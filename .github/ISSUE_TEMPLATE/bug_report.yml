@@ -1,0 +1,37 @@
+name: Bug report
+description: Something does not work as expected
+labels: [bug]
+body:
+  - type: textarea
+    id: current
+    attributes:
+      label: Current behaviour
+      description: What happens? Include the full error message if there is one.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behaviour
+    validations:
+      required: true
+  - type: textarea
+    id: code
+    attributes:
+      label: Code to reproduce it
+      render: python
+  - type: textarea
+    id: payload
+    attributes:
+      label: Payload
+      description: >-
+        If a value is wrong or missing, paste the update from Dota 2 (see
+        examples/record_payloads.py). Remove names and Steam IDs first.
+      render: json
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      placeholder: dota2gsipy 0.2.0, Python 3.15, Windows 11
+    validations:
+      required: true

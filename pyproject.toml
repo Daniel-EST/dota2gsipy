@@ -1,0 +1,51 @@
+[project]
+name = "dota2gsipy"
+version = "0.2.0"
+description = "A Python library to interface the Game State Integration in Dota 2."
+readme = "README.md"
+requires-python = ">=3.15"
+license = "LGPL-3.0-or-later"
+license-files = ["LICENSE"]
+authors = [{ name = "Daniel-EST" }]
+keywords = ["python", "games", "moba", "gsi", "dota2"]
+classifiers = [
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.15",
+    "Topic :: Games/Entertainment",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.urls]
+Documentation = "https://github.com/Daniel-EST/dota2gsipy/tree/master/docs"
+Repository = "https://github.com/Daniel-EST/dota2gsipy"
+Issues = "https://github.com/Daniel-EST/dota2gsipy/issues"
+
+[dependency-groups]
+dev = ["mypy>=2.5", "pytest>=9.2", "ruff>=0.17.8"]
+
+[build-system]
+requires = ["uv_build>=0.14.0,<0.15"]
+build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-root = ""
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "UP", "B", "C4", "SIM", "RUF", "PT", "RET"]
+
+[tool.ruff.lint.flake8-bugbear]
+# Frozen, so it is safe as a shared default.
+extend-immutable-calls = ["dota2gsipy.position.Position"]
+
+[tool.mypy]
+strict = true
+files = ["dota2gsipy", "examples", "scripts", "tests"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["error"]

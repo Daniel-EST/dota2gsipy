@@ -1,37 +1,49 @@
-from typing import DefaultDict, Union
-from collections import defaultdict
+from dataclasses import dataclass
+from typing import Self
+
+from .._parsing import Payload, get_bool, get_int, get_str
 
 
-class Item: 
-    def __init__(self, payload: DefaultDict[str, Union[str, int]]):
-        item = defaultdict(lambda: None, payload)
-        self.__name = item['name']
-        self.__purchaser = item['purchaser']
-        self.__can_cast = item['can_cast']
-        self.__cooldown = item['cooldown']
-        self.__passive = item['passive']
-        self.__charges = item['charges']
+@dataclass(frozen=True, slots=True, kw_only=True)
+class Item:
+    """An item slot. The game names an unused slot ``empty``."""
+
+    name: str | None = None
+    purchaser: int | None = None
+    """The id of the player who bought it."""
+    item_level: int | None = None
+    contains_rune: str | None = None
+    """The rune in a Bottle, or ``empty``."""
+    can_cast: bool | None = None
+    cooldown: int | None = None
+    """Seconds left."""
+    max_cooldown: int | None = None
+    """Seconds the current cooldown started from."""
+    passive: bool | None = None
+    charges: int | None = None
+    item_charges: int | None = None
+    ability_charges: int | None = None
+    max_charges: int | None = None
+    charge_cooldown: int | None = None
 
     @property
-    def name(self):
-        return self.__name
+    def is_empty(self) -> bool:
+        return self.name is None or self.name == "empty"
 
-    @property
-    def purchaser(self):
-        return self.__purchaser
-
-    @property
-    def can_cast(self):
-        return self.__can_cast
-    
-    @property
-    def cooldown(self):
-        return self.__cooldown
-    
-    @property
-    def passive(self):
-        return self.__passive
-    
-    @property
-    def charges(self):
-        return self.__charges
+    @classmethod
+    def from_payload(cls, item: Payload) -> Self:
+        return cls(
+            name=get_str(item, "name"),
+            purchaser=get_int(item, "purchaser"),
+            item_level=get_int(item, "item_level"),
+            contains_rune=get_str(item, "contains_rune"),
+            can_cast=get_bool(item, "can_cast"),
+            cooldown=get_int(item, "cooldown"),
+            max_cooldown=get_int(item, "max_cooldown"),
+            passive=get_bool(item, "passive"),
+            charges=get_int(item, "charges"),
+            item_charges=get_int(item, "item_charges"),
+            ability_charges=get_int(item, "ability_charges"),
+            max_charges=get_int(item, "max_charges"),
+            charge_cooldown=get_int(item, "charge_cooldown"),
+        )

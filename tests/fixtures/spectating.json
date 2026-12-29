@@ -1,0 +1,5685 @@
+{
+ "provider": {
+  "name": "Dota 2",
+  "appid": 570,
+  "version": 48,
+  "timestamp": 1700000921
+ },
+ "map": {
+  "name": "start",
+  "matchid": "1000000000",
+  "game_time": 869,
+  "clock_time": 652,
+  "daytime": true,
+  "nightstalker_night": false,
+  "radiant_score": 13,
+  "dire_score": 9,
+  "game_state": "DOTA_GAMERULES_STATE_GAME_IN_PROGRESS",
+  "paused": false,
+  "win_team": "none",
+  "customgamename": "",
+  "radiant_ward_purchase_cooldown": 68,
+  "dire_ward_purchase_cooldown": 68,
+  "roshan_state": "alive",
+  "roshan_state_end_seconds": 0,
+  "tormentor_state": "has_not_spawned",
+  "tormentor_state_end_seconds": 247,
+  "tormentor_state_location": "bottom",
+  "radiant_glyph_cooldown": 0,
+  "dire_glyph_cooldown": 247.12646484375,
+  "radiant_scan_cooldown": 0,
+  "radiant_scan_charges": 2,
+  "dire_scan_cooldown": 0,
+  "dire_scan_charges": 2,
+  "radiant_wisdom_shrine": false,
+  "dire_wisdom_shrine": false,
+  "radiant_lotus_pool_count": 0,
+  "dire_lotus_pool_count": 0,
+  "watchers": {
+   "watcher0": {
+    "location_x": 7917,
+    "location_y": -1524,
+    "capture_state": "not_captured"
+   },
+   "watcher1": {
+    "location_x": -6464,
+    "location_y": 6656,
+    "capture_state": "not_captured"
+   },
+   "watcher2": {
+    "location_x": 2717,
+    "location_y": -658,
+    "capture_state": "not_captured"
+   },
+   "watcher3": {
+    "location_x": -3484,
+    "location_y": 34,
+    "capture_state": "not_captured"
+   },
+   "watcher4": {
+    "location_x": 1032,
+    "location_y": -4261,
+    "capture_state": "not_captured"
+   },
+   "watcher5": {
+    "location_x": 6528,
+    "location_y": -6592,
+    "capture_state": "not_captured"
+   },
+   "watcher6": {
+    "location_x": 768,
+    "location_y": -7648,
+    "capture_state": "not_captured"
+   },
+   "watcher7": {
+    "location_x": -671,
+    "location_y": 7129,
+    "capture_state": "not_captured"
+   },
+   "watcher8": {
+    "location_x": -1528,
+    "location_y": 3925,
+    "capture_state": "not_captured"
+   },
+   "watcher9": {
+    "location_x": -7808,
+    "location_y": 1056,
+    "capture_state": "not_captured"
+   }
+  },
+  "radiant_win_chance": 43
+ },
+ "player": {
+  "team2": {
+   "player0": {
+    "steamid": "76561190000000000",
+    "accountid": "1000",
+    "name": "Player 0",
+    "activity": "playing",
+    "kills": 0,
+    "deaths": 2,
+    "assists": 6,
+    "last_hits": 11,
+    "denies": 2,
+    "kill_streak": 0,
+    "commands_issued": 3045,
+    "kill_list": {},
+    "team_name": "radiant",
+    "player_slot": 3,
+    "team_slot": 0,
+    "gold": 90,
+    "gold_reliable": 30,
+    "gold_unreliable": 60,
+    "gold_from_hero_kills": 381,
+    "gold_from_creep_kills": 434,
+    "gold_from_summon_kills": 0,
+    "gold_from_income": 955,
+    "gold_from_shared": 381,
+    "gpm": 196,
+    "xpm": 327,
+    "net_worth": 1645,
+    "hero_damage": 5380,
+    "hero_healing": 0,
+    "tower_damage": 0,
+    "wards_purchased": 9,
+    "wards_placed": 4,
+    "wards_destroyed": 3,
+    "runes_activated": 0,
+    "water_runes_activated": 0,
+    "bounty_runes_activated": 0,
+    "camps_stacked": 2,
+    "support_gold_spent": 250,
+    "consumable_gold_spent": 1150,
+    "item_gold_spent": 1465,
+    "gold_lost_to_death": 31,
+    "gold_spent_on_buybacks": 0,
+    "wisdom_shrines_taken": 0,
+    "damage_received_pre_reduction_physical": 3344,
+    "damage_received_pre_reduction_magical": 3769,
+    "damage_received_pre_reduction_pure": 0,
+    "damage_received_post_reduction_physical": 2512,
+    "damage_received_post_reduction_magical": 2143,
+    "damage_received_post_reduction_pure": 0,
+    "damage_outgoing_pre_reduction_physical": 3558,
+    "damage_outgoing_pre_reduction_magical": 5100,
+    "damage_outgoing_pre_reduction_pure": 0,
+    "damage_outgoing_post_reduction_physical": 1945,
+    "damage_outgoing_post_reduction_magical": 3435,
+    "damage_outgoing_post_reduction_pure": 0
+   },
+   "player1": {
+    "steamid": "76561190000000001",
+    "accountid": "1001",
+    "name": "Player 1",
+    "activity": "playing",
+    "kills": 4,
+    "deaths": 3,
+    "assists": 7,
+    "last_hits": 6,
+    "denies": 1,
+    "kill_streak": 3,
+    "commands_issued": 3813,
+    "kill_list": {
+     "victimid_6": 2,
+     "victimid_8": 1,
+     "victimid_9": 1
+    },
+    "team_name": "radiant",
+    "player_slot": 4,
+    "team_slot": 1,
+    "gold": 565,
+    "gold_reliable": 148,
+    "gold_unreliable": 417,
+    "gold_from_hero_kills": 1425,
+    "gold_from_creep_kills": 233,
+    "gold_from_summon_kills": 5,
+    "gold_from_income": 955,
+    "gold_from_shared": 715,
+    "gpm": 252,
+    "xpm": 389,
+    "net_worth": 2615,
+    "hero_damage": 6132,
+    "hero_healing": 0,
+    "tower_damage": 0,
+    "wards_purchased": 11,
+    "wards_placed": 5,
+    "wards_destroyed": 0,
+    "runes_activated": 0,
+    "water_runes_activated": 0,
+    "bounty_runes_activated": 0,
+    "camps_stacked": 1,
+    "support_gold_spent": 250,
+    "consumable_gold_spent": 1120,
+    "item_gold_spent": 1750,
+    "gold_lost_to_death": 45,
+    "gold_spent_on_buybacks": 0,
+    "wisdom_shrines_taken": 1,
+    "damage_received_pre_reduction_physical": 3027,
+    "damage_received_pre_reduction_magical": 2426,
+    "damage_received_pre_reduction_pure": 0,
+    "damage_received_post_reduction_physical": 2428,
+    "damage_received_post_reduction_magical": 1744,
+    "damage_received_post_reduction_pure": 0,
+    "damage_outgoing_pre_reduction_physical": 3504,
+    "damage_outgoing_pre_reduction_magical": 5425,
+    "damage_outgoing_pre_reduction_pure": 0,
+    "damage_outgoing_post_reduction_physical": 2454,
+    "damage_outgoing_post_reduction_magical": 3678,
+    "damage_outgoing_post_reduction_pure": 0
+   },
+   "player2": {
+    "steamid": "76561190000000002",
+    "accountid": "1002",
+    "name": "Player 2",
+    "activity": "playing",
+    "kills": 3,
+    "deaths": 1,
+    "assists": 2,
+    "last_hits": 49,
+    "denies": 8,
+    "kill_streak": 2,
+    "commands_issued": 2130,
+    "kill_list": {
+     "victimid_6": 1,
+     "victimid_7": 1,
+     "victimid_8": 1
+    },
+    "team_name": "radiant",
+    "player_slot": 1,
+    "team_slot": 2,
+    "gold": 240,
+    "gold_reliable": 55,
+    "gold_unreliable": 185,
+    "gold_from_hero_kills": 822,
+    "gold_from_creep_kills": 2111,
+    "gold_from_summon_kills": 25,
+    "gold_from_income": 955,
+    "gold_from_shared": 352,
+    "gpm": 367,
+    "xpm": 515,
+    "net_worth": 4235,
+    "hero_damage": 7417,
+    "hero_healing": 230,
+    "tower_damage": 0,
+    "wards_purchased": 3,
+    "wards_placed": 2,
+    "wards_destroyed": 0,
+    "runes_activated": 1,
+    "water_runes_activated": 2,
+    "bounty_runes_activated": 0,
+    "camps_stacked": 0,
+    "support_gold_spent": 0,
+    "consumable_gold_spent": 455,
+    "item_gold_spent": 3830,
+    "gold_lost_to_death": 78,
+    "gold_spent_on_buybacks": 0,
+    "wisdom_shrines_taken": 0,
+    "damage_received_pre_reduction_physical": 5975,
+    "damage_received_pre_reduction_magical": 6889,
+    "damage_received_pre_reduction_pure": 0,
+    "damage_received_post_reduction_physical": 3407,
+    "damage_received_post_reduction_magical": 4926,
+    "damage_received_post_reduction_pure": 0,
+    "damage_outgoing_pre_reduction_physical": 4455,
+    "damage_outgoing_pre_reduction_magical": 0,
+    "damage_outgoing_pre_reduction_pure": 5047,
+    "damage_outgoing_post_reduction_physical": 2625,
+    "damage_outgoing_post_reduction_magical": 0,
+    "damage_outgoing_post_reduction_pure": 4792
+   },
+   "player3": {
+    "steamid": "76561190000000003",
+    "accountid": "1003",
+    "name": "Player 3",
+    "activity": "playing",
+    "kills": 3,
+    "deaths": 2,
+    "assists": 1,
+    "last_hits": 62,
+    "denies": 4,
+    "kill_streak": 0,
+    "commands_issued": 2776,
+    "kill_list": {
+     "victimid_6": 1,
+     "victimid_8": 2
+    },
+    "team_name": "radiant",
+    "player_slot": 10,
+    "team_slot": 3,
+    "gold": 1530,
+    "gold_reliable": 326,
+    "gold_unreliable": 1204,
+    "gold_from_hero_kills": 658,
+    "gold_from_creep_kills": 2058,
+    "gold_from_summon_kills": 0,
+    "gold_from_income": 955,
+    "gold_from_shared": 238,
+    "gpm": 391,
+    "xpm": 381,
+    "net_worth": 4560,
+    "hero_damage": 4148,
+    "hero_healing": 0,
+    "tower_damage": 0,
+    "wards_purchased": 0,
+    "wards_placed": 0,
+    "wards_destroyed": 0,
+    "runes_activated": 0,
+    "water_runes_activated": 0,
+    "bounty_runes_activated": 0,
+    "camps_stacked": 0,
+    "support_gold_spent": 0,
+    "consumable_gold_spent": 440,
+    "item_gold_spent": 2855,
+    "gold_lost_to_death": 149,
+    "gold_spent_on_buybacks": 0,
+    "wisdom_shrines_taken": 0,
+    "damage_received_pre_reduction_physical": 4338,
+    "damage_received_pre_reduction_magical": 3683,
+    "damage_received_pre_reduction_pure": 0,
+    "damage_received_post_reduction_physical": 2845,
+    "damage_received_post_reduction_magical": 2690,
+    "damage_received_post_reduction_pure": 0,
+    "damage_outgoing_pre_reduction_physical": 7479,
+    "damage_outgoing_pre_reduction_magical": 0,
+    "damage_outgoing_pre_reduction_pure": 0,
+    "damage_outgoing_post_reduction_physical": 4148,
+    "damage_outgoing_post_reduction_magical": 0,
+    "damage_outgoing_post_reduction_pure": 0
+   },
+   "player4": {
+    "steamid": "76561190000000004",
+    "accountid": "1004",
+    "name": "Player 4",
+    "activity": "playing",
+    "kills": 3,
+    "deaths": 1,
+    "assists": 4,
+    "last_hits": 60,
+    "denies": 3,
+    "kill_streak": 1,
+    "commands_issued": 1759,
+    "kill_list": {
+     "victimid_6": 1,
+     "victimid_7": 2
+    },
+    "team_name": "radiant",
+    "player_slot": 7,
+    "team_slot": 4,
+    "gold": 108,
+    "gold_reliable": 63,
+    "gold_unreliable": 45,
+    "gold_from_hero_kills": 1035,
+    "gold_from_creep_kills": 1683,
+    "gold_from_summon_kills": 80,
+    "gold_from_income": 955,
+    "gold_from_shared": 605,
+    "gpm": 401,
+    "xpm": 516,
+    "net_worth": 4525,
+    "hero_damage": 5174,
+    "hero_healing": 193,
+    "tower_damage": 0,
+    "wards_purchased": 0,
+    "wards_placed": 0,
+    "wards_destroyed": 0,
+    "runes_activated": 0,
+    "water_runes_activated": 0,
+    "bounty_runes_activated": 1,
+    "camps_stacked": 0,
+    "support_gold_spent": 0,
+    "consumable_gold_spent": 480,
+    "item_gold_spent": 4335,
+    "gold_lost_to_death": 49,
+    "gold_spent_on_buybacks": 0,
+    "wisdom_shrines_taken": 0,
+    "damage_received_pre_reduction_physical": 4812,
+    "damage_received_pre_reduction_magical": 3033,
+    "damage_received_pre_reduction_pure": 0,
+    "damage_received_post_reduction_physical": 2915,
+    "damage_received_post_reduction_magical": 1780,
+    "damage_received_post_reduction_pure": 0,
+    "damage_outgoing_pre_reduction_physical": 3972,
+    "damage_outgoing_pre_reduction_magical": 3935,
+    "damage_outgoing_pre_reduction_pure": 0,
+    "damage_outgoing_post_reduction_physical": 2571,
+    "damage_outgoing_post_reduction_magical": 2603,
+    "damage_outgoing_post_reduction_pure": 0
+   }
+  },
+  "team3": {
+   "player5": {
+    "steamid": "76561190000000005",
+    "accountid": "1005",
+    "name": "Player 5",
+    "activity": "playing",
+    "kills": 1,
+    "deaths": 0,
+    "assists": 1,
+    "last_hits": 71,
+    "denies": 16,
+    "kill_streak": 1,
+    "commands_issued": 3642,
+    "kill_list": {
+     "victimid_2": 1
+    },
+    "team_name": "dire",
+    "player_slot": 5,
+    "team_slot": 0,
+    "gold": 13,
+    "gold_reliable": 13,
+    "gold_unreliable": 0,
+    "gold_from_hero_kills": 316,
+    "gold_from_creep_kills": 2517,
+    "gold_from_summon_kills": 0,
+    "gold_from_income": 955,
+    "gold_from_shared": 146,
+    "gpm": 438,
+    "xpm": 526,
+    "net_worth": 4803,
+    "hero_damage": 7748,
+    "hero_healing": 0,
+    "tower_damage": 0,
+    "wards_purchased": 6,
+    "wards_placed": 4,
+    "wards_destroyed": 3,
+    "runes_activated": 2,
+    "water_runes_activated": 2,
+    "bounty_runes_activated": 4,
+    "camps_stacked": 0,
+    "support_gold_spent": 100,
+    "consumable_gold_spent": 775,
+    "item_gold_spent": 4580,
+    "gold_lost_to_death": 0,
+    "gold_spent_on_buybacks": 0,
+    "wisdom_shrines_taken": 0,
+    "damage_received_pre_reduction_physical": 3197,
+    "damage_received_pre_reduction_magical": 1181,
+    "damage_received_pre_reduction_pure": 3211,
+    "damage_received_post_reduction_physical": 2029,
+    "damage_received_post_reduction_magical": 851,
+    "damage_received_post_reduction_pure": 3217,
+    "damage_outgoing_pre_reduction_physical": 5785,
+    "damage_outgoing_pre_reduction_magical": 6172,
+    "damage_outgoing_pre_reduction_pure": 0,
+    "damage_outgoing_post_reduction_physical": 3463,
+    "damage_outgoing_post_reduction_magical": 4285,
+    "damage_outgoing_post_reduction_pure": 0
+   },
+   "player6": {
+    "steamid": "76561190000000006",
+    "accountid": "1006",
+    "name": "Player 6",
+    "activity": "playing",
+    "kills": 2,
+    "deaths": 5,
+    "assists": 2,
+    "last_hits": 7,
+    "denies": 1,
+    "kill_streak": 0,
+    "commands_issued": 3405,
+    "kill_list": {
+     "victimid_1": 2
+    },
+    "team_name": "dire",
+    "player_slot": 9,
+    "team_slot": 1,
+    "gold": 221,
+    "gold_reliable": 124,
+    "gold_unreliable": 97,
+    "gold_from_hero_kills": 559,
+    "gold_from_creep_kills": 301,
+    "gold_from_summon_kills": 0,
+    "gold_from_income": 955,
+    "gold_from_shared": 279,
+    "gpm": 203,
+    "xpm": 245,
+    "net_worth": 2086,
+    "hero_damage": 4330,
+    "hero_healing": 1146,
+    "tower_damage": 45,
+    "wards_purchased": 6,
+    "wards_placed": 2,
+    "wards_destroyed": 1,
+    "runes_activated": 0,
+    "water_runes_activated": 0,
+    "bounty_runes_activated": 0,
+    "camps_stacked": 1,
+    "support_gold_spent": 150,
+    "consumable_gold_spent": 810,
+    "item_gold_spent": 1700,
+    "gold_lost_to_death": 82,
+    "gold_spent_on_buybacks": 0,
+    "wisdom_shrines_taken": 0,
+    "damage_received_pre_reduction_physical": 4247,
+    "damage_received_pre_reduction_magical": 3627,
+    "damage_received_pre_reduction_pure": 558,
+    "damage_received_post_reduction_physical": 3355,
+    "damage_received_post_reduction_magical": 2572,
+    "damage_received_post_reduction_pure": 379,
+    "damage_outgoing_pre_reduction_physical": 3499,
+    "damage_outgoing_pre_reduction_magical": 2334,
+    "damage_outgoing_pre_reduction_pure": 0,
+    "damage_outgoing_post_reduction_physical": 2598,
+    "damage_outgoing_post_reduction_magical": 1732,
+    "damage_outgoing_post_reduction_pure": 0
+   },
+   "player7": {
+    "steamid": "76561190000000007",
+    "accountid": "1007",
+    "name": "Player 7",
+    "activity": "playing",
+    "kills": 1,
+    "deaths": 3,
+    "assists": 1,
+    "last_hits": 63,
+    "denies": 1,
+    "kill_streak": 0,
+    "commands_issued": 3860,
+    "kill_list": {
+     "victimid_4": 1
+    },
+    "team_name": "dire",
+    "player_slot": 2,
+    "team_slot": 2,
+    "gold": 124,
+    "gold_reliable": 49,
+    "gold_unreliable": 75,
+    "gold_from_hero_kills": 255,
+    "gold_from_creep_kills": 2282,
+    "gold_from_summon_kills": 0,
+    "gold_from_income": 955,
+    "gold_from_shared": 115,
+    "gpm": 392,
+    "xpm": 433,
+    "net_worth": 4444,
+    "hero_damage": 3416,
+    "hero_healing": 0,
+    "tower_damage": 326,
+    "wards_purchased": 1,
+    "wards_placed": 0,
+    "wards_destroyed": 0,
+    "runes_activated": 0,
+    "water_runes_activated": 0,
+    "bounty_runes_activated": 1,
+    "camps_stacked": 0,
+    "support_gold_spent": 0,
+    "consumable_gold_spent": 355,
+    "item_gold_spent": 4210,
+    "gold_lost_to_death": 184,
+    "gold_spent_on_buybacks": 0,
+    "wisdom_shrines_taken": 0,
+    "damage_received_pre_reduction_physical": 4267,
+    "damage_received_pre_reduction_magical": 3049,
+    "damage_received_pre_reduction_pure": 477,
+    "damage_received_post_reduction_physical": 2425,
+    "damage_received_post_reduction_magical": 2207,
+    "damage_received_post_reduction_pure": 477,
+    "damage_outgoing_pre_reduction_physical": 3281,
+    "damage_outgoing_pre_reduction_magical": 2320,
+    "damage_outgoing_pre_reduction_pure": 0,
+    "damage_outgoing_post_reduction_physical": 2106,
+    "damage_outgoing_post_reduction_magical": 1310,
+    "damage_outgoing_post_reduction_pure": 0
+   },
+   "player8": {
+    "steamid": "76561190000000008",
+    "accountid": "1008",
+    "name": "Player 8",
+    "activity": "playing",
+    "kills": 1,
+    "deaths": 4,
+    "assists": 3,
+    "last_hits": 41,
+    "denies": 5,
+    "kill_streak": 0,
+    "commands_issued": 4519,
+    "kill_list": {
+     "victimid_3": 1
+    },
+    "team_name": "dire",
+    "player_slot": 8,
+    "team_slot": 3,
+    "gold": 928,
+    "gold_reliable": 499,
+    "gold_unreliable": 429,
+    "gold_from_hero_kills": 479,
+    "gold_from_creep_kills": 1513,
+    "gold_from_summon_kills": 0,
+    "gold_from_income": 955,
+    "gold_from_shared": 319,
+    "gpm": 320,
+    "xpm": 352,
+    "net_worth": 3498,
+    "hero_damage": 4681,
+    "hero_healing": 0,
+    "tower_damage": 0,
+    "wards_purchased": 0,
+    "wards_placed": 0,
+    "wards_destroyed": 0,
+    "runes_activated": 0,
+    "water_runes_activated": 0,
+    "bounty_runes_activated": 0,
+    "camps_stacked": 0,
+    "support_gold_spent": 80,
+    "consumable_gold_spent": 435,
+    "item_gold_spent": 2460,
+    "gold_lost_to_death": 263,
+    "gold_spent_on_buybacks": 0,
+    "wisdom_shrines_taken": 0,
+    "damage_received_pre_reduction_physical": 7842,
+    "damage_received_pre_reduction_magical": 4466,
+    "damage_received_pre_reduction_pure": 634,
+    "damage_received_post_reduction_physical": 3585,
+    "damage_received_post_reduction_magical": 2579,
+    "damage_received_post_reduction_pure": 550,
+    "damage_outgoing_pre_reduction_physical": 2699,
+    "damage_outgoing_pre_reduction_magical": 4088,
+    "damage_outgoing_pre_reduction_pure": 0,
+    "damage_outgoing_post_reduction_physical": 1778,
+    "damage_outgoing_post_reduction_magical": 2903,
+    "damage_outgoing_post_reduction_pure": 0
+   },
+   "player9": {
+    "steamid": "76561190000000009",
+    "accountid": "1009",
+    "name": "Player 9",
+    "activity": "playing",
+    "kills": 4,
+    "deaths": 1,
+    "assists": 1,
+    "last_hits": 8,
+    "denies": 2,
+    "kill_streak": 0,
+    "commands_issued": 3570,
+    "kill_list": {
+     "victimid_0": 2,
+     "victimid_1": 1,
+     "victimid_3": 1
+    },
+    "team_name": "dire",
+    "player_slot": 6,
+    "team_slot": 4,
+    "gold": 456,
+    "gold_reliable": 334,
+    "gold_unreliable": 122,
+    "gold_from_hero_kills": 950,
+    "gold_from_creep_kills": 457,
+    "gold_from_summon_kills": 0,
+    "gold_from_income": 955,
+    "gold_from_shared": 285,
+    "gpm": 252,
+    "xpm": 325,
+    "net_worth": 2341,
+    "hero_damage": 7215,
+    "hero_healing": 0,
+    "tower_damage": 0,
+    "wards_purchased": 9,
+    "wards_placed": 5,
+    "wards_destroyed": 1,
+    "runes_activated": 0,
+    "water_runes_activated": 0,
+    "bounty_runes_activated": 1,
+    "camps_stacked": 1,
+    "support_gold_spent": 360,
+    "consumable_gold_spent": 1265,
+    "item_gold_spent": 1880,
+    "gold_lost_to_death": 60,
+    "gold_spent_on_buybacks": 0,
+    "wisdom_shrines_taken": 1,
+    "damage_received_pre_reduction_physical": 3416,
+    "damage_received_pre_reduction_magical": 2138,
+    "damage_received_pre_reduction_pure": 169,
+    "damage_received_post_reduction_physical": 2349,
+    "damage_received_post_reduction_magical": 1507,
+    "damage_received_post_reduction_pure": 169,
+    "damage_outgoing_pre_reduction_physical": 6233,
+    "damage_outgoing_pre_reduction_magical": 4887,
+    "damage_outgoing_pre_reduction_pure": 0,
+    "damage_outgoing_post_reduction_physical": 4162,
+    "damage_outgoing_post_reduction_magical": 3053,
+    "damage_outgoing_post_reduction_pure": 0
+   }
+  }
+ },
+ "hero": {
+  "team2": {
+   "player0": {
+    "facet": 0,
+    "xpos": -288,
+    "ypos": -1190,
+    "id": 86,
+    "name": "npc_dota_hero_rubick",
+    "level": 6,
+    "xp": 3567,
+    "alive": true,
+    "respawn_seconds": 0,
+    "buyback_cost": 326,
+    "buyback_cooldown": 0,
+    "health": 672,
+    "max_health": 840,
+    "health_percent": 80,
+    "mana": 191,
+    "max_mana": 591,
+    "mana_percent": 32,
+    "silenced": false,
+    "stunned": false,
+    "disarmed": false,
+    "magicimmune": false,
+    "hexed": false,
+    "muted": false,
+    "break": false,
+    "aghanims_scepter": false,
+    "aghanims_shard": false,
+    "smoked": false,
+    "permanent_buffs": {
+     "modifier_rubick_curiosity_from_heroes_tracker": {
+      "stack_count": 3
+     }
+    },
+    "has_debuff": false,
+    "selected_unit": false,
+    "talent_1": false,
+    "talent_2": false,
+    "talent_3": false,
+    "talent_4": false,
+    "talent_5": false,
+    "talent_6": false,
+    "talent_7": false,
+    "talent_8": false,
+    "attributes_level": 0
+   },
+   "player1": {
+    "facet": 0,
+    "xpos": 93,
+    "ypos": -117,
+    "id": 131,
+    "name": "npc_dota_hero_ringmaster",
+    "level": 7,
+    "xp": 4238,
+    "alive": true,
+    "respawn_seconds": 0,
+    "buyback_cost": 401,
+    "buyback_cooldown": 0,
+    "health": 505,
+    "max_health": 900,
+    "health_percent": 56,
+    "mana": 76,
+    "max_mana": 615,
+    "mana_percent": 12,
+    "silenced": false,
+    "stunned": false,
+    "disarmed": false,
+    "magicimmune": false,
+    "hexed": false,
+    "muted": false,
+    "break": false,
+    "aghanims_scepter": false,
+    "aghanims_shard": false,
+    "smoked": false,
+    "permanent_buffs": {},
+    "has_debuff": true,
+    "selected_unit": false,
+    "talent_1": false,
+    "talent_2": false,
+    "talent_3": false,
+    "talent_4": false,
+    "talent_5": false,
+    "talent_6": false,
+    "talent_7": false,
+    "talent_8": false,
+    "attributes_level": 0
+   },
+   "player2": {
+    "facet": 0,
+    "xpos": 174,
+    "ypos": -790,
+    "id": 57,
+    "name": "npc_dota_hero_omniknight",
+    "level": 8,
+    "xp": 5605,
+    "alive": true,
+    "respawn_seconds": 0,
+    "buyback_cost": 525,
+    "buyback_cooldown": 0,
+    "health": 192,
+    "max_health": 1610,
+    "health_percent": 11,
+    "mana": 200,
+    "max_mana": 507,
+    "mana_percent": 39,
+    "silenced": false,
+    "stunned": false,
+    "disarmed": false,
+    "magicimmune": false,
+    "hexed": false,
+    "muted": false,
+    "break": false,
+    "aghanims_scepter": false,
+    "aghanims_shard": false,
+    "smoked": false,
+    "permanent_buffs": {},
+    "has_debuff": true,
+    "selected_unit": false,
+    "talent_1": false,
+    "talent_2": false,
+    "talent_3": false,
+    "talent_4": false,
+    "talent_5": false,
+    "talent_6": false,
+    "talent_7": false,
+    "talent_8": false,
+    "attributes_level": 0
+   },
+   "player3": {
+    "facet": 0,
+    "xpos": 1883,
+    "ypos": -4895,
+    "id": 56,
+    "name": "npc_dota_hero_clinkz",
+    "level": 7,
+    "xp": 4148,
+    "alive": true,
+    "respawn_seconds": 0,
+    "buyback_cost": 550,
+    "buyback_cooldown": 0,
+    "health": 1095,
+    "max_health": 1305,
+    "health_percent": 83,
+    "mana": 305,
+    "max_mana": 519,
+    "mana_percent": 58,
+    "silenced": false,
+    "stunned": false,
+    "disarmed": false,
+    "magicimmune": false,
+    "hexed": false,
+    "muted": false,
+    "break": false,
+    "aghanims_scepter": false,
+    "aghanims_shard": false,
+    "smoked": false,
+    "permanent_buffs": {},
+    "has_debuff": false,
+    "selected_unit": false,
+    "talent_1": false,
+    "talent_2": false,
+    "talent_3": false,
+    "talent_4": false,
+    "talent_5": false,
+    "talent_6": false,
+    "talent_7": false,
+    "talent_8": false,
+    "attributes_level": 0
+   },
+   "player4": {
+    "facet": 0,
+    "xpos": -6781,
+    "ypos": -6529,
+    "id": 135,
+    "name": "npc_dota_hero_dawnbreaker",
+    "level": 8,
+    "xp": 5622,
+    "alive": true,
+    "respawn_seconds": 0,
+    "buyback_cost": 548,
+    "buyback_cooldown": 0,
+    "health": 798,
+    "max_health": 1800,
+    "health_percent": 44,
+    "mana": 274,
+    "max_mana": 543,
+    "mana_percent": 50,
+    "silenced": false,
+    "stunned": false,
+    "disarmed": false,
+    "magicimmune": false,
+    "hexed": false,
+    "muted": false,
+    "break": false,
+    "aghanims_scepter": false,
+    "aghanims_shard": false,
+    "smoked": false,
+    "permanent_buffs": {},
+    "has_debuff": false,
+    "selected_unit": false,
+    "talent_1": false,
+    "talent_2": false,
+    "talent_3": false,
+    "talent_4": false,
+    "talent_5": false,
+    "talent_6": false,
+    "talent_7": false,
+    "talent_8": false,
+    "attributes_level": 0
+   }
+  },
+  "team3": {
+   "player5": {
+    "facet": 0,
+    "xpos": 3043,
+    "ypos": 3034,
+    "id": 7,
+    "name": "npc_dota_hero_earthshaker",
+    "level": 8,
+    "xp": 5728,
+    "alive": true,
+    "respawn_seconds": 0,
+    "buyback_cost": 569,
+    "buyback_cooldown": 0,
+    "health": 45,
+    "max_health": 1320,
+    "health_percent": 3,
+    "mana": 102,
+    "max_mana": 495,
+    "mana_percent": 20,
+    "silenced": false,
+    "stunned": false,
+    "disarmed": false,
+    "magicimmune": false,
+    "hexed": false,
+    "muted": false,
+    "break": false,
+    "aghanims_scepter": false,
+    "aghanims_shard": false,
+    "smoked": false,
+    "permanent_buffs": {},
+    "has_debuff": false,
+    "selected_unit": false,
+    "talent_1": false,
+    "talent_2": false,
+    "talent_3": false,
+    "talent_4": false,
+    "talent_5": false,
+    "talent_6": false,
+    "talent_7": false,
+    "talent_8": false,
+    "attributes_level": 0
+   },
+   "player6": {
+    "facet": 0,
+    "xpos": -1205,
+    "ypos": 1212,
+    "id": 37,
+    "name": "npc_dota_hero_warlock",
+    "level": 5,
+    "xp": 2673,
+    "alive": true,
+    "respawn_seconds": 0,
+    "buyback_cost": 360,
+    "buyback_cooldown": 0,
+    "health": 820,
+    "max_health": 820,
+    "health_percent": 100,
+    "mana": 474,
+    "max_mana": 519,
+    "mana_percent": 91,
+    "silenced": false,
+    "stunned": false,
+    "disarmed": false,
+    "magicimmune": false,
+    "hexed": false,
+    "muted": false,
+    "break": false,
+    "aghanims_scepter": false,
+    "aghanims_shard": false,
+    "smoked": false,
+    "permanent_buffs": {},
+    "has_debuff": false,
+    "selected_unit": false,
+    "talent_1": false,
+    "talent_2": false,
+    "talent_3": false,
+    "talent_4": false,
+    "talent_5": false,
+    "talent_6": false,
+    "talent_7": false,
+    "talent_8": false,
+    "attributes_level": 0
+   },
+   "player7": {
+    "facet": 0,
+    "xpos": -4064,
+    "ypos": 5005,
+    "id": 12,
+    "name": "npc_dota_hero_phantom_lancer",
+    "level": 7,
+    "xp": 4713,
+    "alive": true,
+    "respawn_seconds": 0,
+    "buyback_cost": 541,
+    "buyback_cooldown": 0,
+    "health": 977,
+    "max_health": 1020,
+    "health_percent": 95,
+    "mana": 531,
+    "max_mana": 531,
+    "mana_percent": 100,
+    "silenced": false,
+    "stunned": false,
+    "disarmed": false,
+    "magicimmune": false,
+    "hexed": false,
+    "muted": false,
+    "break": false,
+    "aghanims_scepter": false,
+    "aghanims_shard": false,
+    "smoked": false,
+    "permanent_buffs": {},
+    "has_debuff": false,
+    "selected_unit": false,
+    "talent_1": false,
+    "talent_2": false,
+    "talent_3": false,
+    "talent_4": false,
+    "talent_5": false,
+    "talent_6": false,
+    "talent_7": false,
+    "talent_8": false,
+    "attributes_level": 0
+   },
+   "player8": {
+    "facet": 0,
+    "xpos": 5220,
+    "ypos": 5284,
+    "id": 102,
+    "name": "npc_dota_hero_abaddon",
+    "level": 7,
+    "xp": 3837,
+    "alive": true,
+    "respawn_seconds": 0,
+    "buyback_cost": 469,
+    "buyback_cooldown": 0,
+    "health": 1040,
+    "max_health": 1040,
+    "health_percent": 100,
+    "mana": 519,
+    "max_mana": 519,
+    "mana_percent": 100,
+    "silenced": false,
+    "stunned": false,
+    "disarmed": false,
+    "magicimmune": false,
+    "hexed": false,
+    "muted": false,
+    "break": false,
+    "aghanims_scepter": false,
+    "aghanims_shard": false,
+    "smoked": false,
+    "permanent_buffs": {},
+    "has_debuff": false,
+    "selected_unit": false,
+    "talent_1": false,
+    "talent_2": false,
+    "talent_3": false,
+    "talent_4": false,
+    "talent_5": false,
+    "talent_6": false,
+    "talent_7": false,
+    "talent_8": false,
+    "attributes_level": 0
+   },
+   "player9": {
+    "facet": 0,
+    "xpos": 161,
+    "ypos": 38,
+    "id": 21,
+    "name": "npc_dota_hero_windrunner",
+    "level": 6,
+    "xp": 3547,
+    "alive": false,
+    "respawn_seconds": 25,
+    "buyback_cost": 380,
+    "buyback_cooldown": 0,
+    "health": 0,
+    "max_health": 920,
+    "health_percent": 0,
+    "mana": 65,
+    "max_mana": 543,
+    "mana_percent": 11,
+    "silenced": false,
+    "stunned": false,
+    "disarmed": false,
+    "magicimmune": false,
+    "hexed": false,
+    "muted": false,
+    "break": false,
+    "aghanims_scepter": false,
+    "aghanims_shard": false,
+    "smoked": false,
+    "permanent_buffs": {},
+    "has_debuff": false,
+    "selected_unit": true,
+    "talent_1": false,
+    "talent_2": false,
+    "talent_3": false,
+    "talent_4": false,
+    "talent_5": false,
+    "talent_6": false,
+    "talent_7": false,
+    "talent_8": false,
+    "attributes_level": 0
+   }
+  }
+ },
+ "abilities": {
+  "team2": {
+   "player0": {
+    "ability0": {
+     "name": "rubick_telekinesis",
+     "level": 1,
+     "can_cast": true,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 23,
+     "ultimate": false
+    },
+    "ability1": {
+     "name": "rubick_fade_bolt",
+     "level": 3,
+     "can_cast": true,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 13,
+     "ultimate": false
+    },
+    "ability2": {
+     "name": "rubick_arcane_supremacy",
+     "level": 1,
+     "can_cast": false,
+     "passive": true,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "ultimate": false
+    },
+    "ability3": {
+     "name": "windrunner_powershot",
+     "level": 3,
+     "can_cast": false,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 5,
+     "max_cooldown": 10,
+     "ultimate": false
+    },
+    "ability4": {
+     "name": "rubick_empty2",
+     "level": 0,
+     "can_cast": false,
+     "passive": true,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "ultimate": false
+    },
+    "ability5": {
+     "name": "rubick_spell_steal",
+     "level": 1,
+     "can_cast": true,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 17,
+     "ultimate": true
+    }
+   },
+   "player1": {
+    "ability0": {
+     "name": "ringmaster_tame_the_beasts",
+     "level": 4,
+     "can_cast": false,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 13,
+     "ultimate": false
+    },
+    "ability1": {
+     "name": "ringmaster_the_box",
+     "level": 0,
+     "can_cast": false,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "ultimate": false
+    },
+    "ability2": {
+     "name": "ringmaster_impalement",
+     "level": 2,
+     "can_cast": true,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 2,
+     "ultimate": false,
+     "charges": 1,
+     "max_charges": 3,
+     "charge_cooldown": 17
+    },
+    "ability3": {
+     "name": "ringmaster_whoopee_cushion",
+     "level": 1,
+     "can_cast": true,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 4,
+     "ultimate": false,
+     "charges": 5,
+     "max_charges": 99,
+     "charge_cooldown": 0
+    },
+    "ability4": {
+     "name": "ringmaster_wheel",
+     "level": 1,
+     "can_cast": false,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 14,
+     "max_cooldown": 91,
+     "ultimate": true
+    }
+   },
+   "player2": {
+    "ability0": {
+     "name": "omniknight_purification",
+     "level": 4,
+     "can_cast": false,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 3,
+     "max_cooldown": 13,
+     "ultimate": false
+    },
+    "ability1": {
+     "name": "omniknight_martyr",
+     "level": 0,
+     "can_cast": false,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "ultimate": false
+    },
+    "ability2": {
+     "name": "omniknight_hammer_of_purity",
+     "level": 4,
+     "can_cast": true,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 5,
+     "ultimate": false
+    },
+    "ability3": {
+     "name": "omniknight_guardian_angel",
+     "level": 0,
+     "can_cast": false,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "ultimate": true
+    }
+   },
+   "player3": {
+    "ability0": {
+     "name": "clinkz_strafe",
+     "level": 0,
+     "can_cast": false,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "ultimate": false
+    },
+    "ability1": {
+     "name": "clinkz_searing_arrows",
+     "level": 3,
+     "can_cast": true,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "ultimate": false
+    },
+    "ability2": {
+     "name": "clinkz_death_pact",
+     "level": 3,
+     "can_cast": false,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "ultimate": false,
+     "charges": 0,
+     "max_charges": 2,
+     "charge_cooldown": 2
+    },
+    "ability3": {
+     "name": "clinkz_wind_walk",
+     "level": 1,
+     "can_cast": false,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 13,
+     "max_cooldown": 25,
+     "ultimate": true
+    },
+    "ability4": {
+     "name": "clinkz_infernal_shred",
+     "level": 1,
+     "can_cast": false,
+     "passive": true,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "ultimate": false
+    }
+   },
+   "player4": {
+    "ability0": {
+     "name": "dawnbreaker_fire_wreath",
+     "level": 2,
+     "can_cast": true,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 16,
+     "ultimate": false
+    },
+    "ability1": {
+     "name": "dawnbreaker_celestial_hammer",
+     "level": 4,
+     "can_cast": true,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 13,
+     "ultimate": false
+    },
+    "ability2": {
+     "name": "dawnbreaker_luminosity",
+     "level": 1,
+     "can_cast": false,
+     "passive": true,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "ultimate": false
+    },
+    "ability3": {
+     "name": "dawnbreaker_solar_guardian",
+     "level": 1,
+     "can_cast": true,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 111,
+     "ultimate": true
+    }
+   }
+  },
+  "team3": {
+   "player5": {
+    "ability0": {
+     "name": "earthshaker_fissure",
+     "level": 1,
+     "can_cast": false,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 4,
+     "max_cooldown": 19,
+     "ultimate": false
+    },
+    "ability1": {
+     "name": "earthshaker_enchant_totem",
+     "level": 3,
+     "can_cast": true,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 6,
+     "ultimate": false
+    },
+    "ability2": {
+     "name": "earthshaker_aftershock",
+     "level": 3,
+     "can_cast": false,
+     "passive": true,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "ultimate": false
+    },
+    "ability3": {
+     "name": "earthshaker_echo_slam",
+     "level": 1,
+     "can_cast": false,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 112,
+     "max_cooldown": 126,
+     "ultimate": true
+    },
+    "ability4": {
+     "name": "earthshaker_slugger",
+     "level": 1,
+     "can_cast": false,
+     "passive": true,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "ultimate": false
+    }
+   },
+   "player6": {
+    "ability0": {
+     "name": "warlock_fatal_bonds",
+     "level": 3,
+     "can_cast": true,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 27,
+     "ultimate": false
+    },
+    "ability1": {
+     "name": "warlock_shadow_word",
+     "level": 2,
+     "can_cast": true,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 15,
+     "ultimate": false
+    },
+    "ability2": {
+     "name": "warlock_upheaval",
+     "level": 0,
+     "can_cast": false,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "ultimate": false
+    },
+    "ability3": {
+     "name": "warlock_eldritch_summoning",
+     "level": 1,
+     "can_cast": false,
+     "passive": true,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "ultimate": false
+    },
+    "ability4": {
+     "name": "warlock_rain_of_chaos",
+     "level": 0,
+     "can_cast": false,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "ultimate": true
+    }
+   },
+   "player7": {
+    "ability0": {
+     "name": "phantom_lancer_spirit_lance",
+     "level": 4,
+     "can_cast": true,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 8,
+     "ultimate": false
+    },
+    "ability1": {
+     "name": "phantom_lancer_doppelwalk",
+     "level": 1,
+     "can_cast": true,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 23,
+     "ultimate": false
+    },
+    "ability2": {
+     "name": "phantom_lancer_phantom_edge",
+     "level": 1,
+     "can_cast": true,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 9,
+     "max_cooldown": 16,
+     "ultimate": false
+    },
+    "ability3": {
+     "name": "phantom_lancer_juxtapose",
+     "level": 1,
+     "can_cast": false,
+     "passive": true,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "ultimate": true
+    }
+   },
+   "player8": {
+    "ability0": {
+     "name": "abaddon_death_coil",
+     "level": 0,
+     "can_cast": false,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "ultimate": false
+    },
+    "ability1": {
+     "name": "abaddon_aphotic_shield",
+     "level": 4,
+     "can_cast": true,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 8,
+     "ultimate": false
+    },
+    "ability2": {
+     "name": "abaddon_frostmourne",
+     "level": 2,
+     "can_cast": false,
+     "passive": true,
+     "ability_active": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "ultimate": false
+    },
+    "ability3": {
+     "name": "abaddon_borrowed_time",
+     "level": 1,
+     "can_cast": false,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 7,
+     "max_cooldown": 86,
+     "ultimate": true
+    }
+   },
+   "player9": {
+    "ability0": {
+     "name": "windrunner_shackleshot",
+     "level": 1,
+     "can_cast": false,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 5,
+     "max_cooldown": 17,
+     "ultimate": false
+    },
+    "ability1": {
+     "name": "windrunner_powershot",
+     "level": 3,
+     "can_cast": false,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 10,
+     "max_cooldown": 11,
+     "ultimate": false
+    },
+    "ability2": {
+     "name": "windrunner_windrun",
+     "level": 1,
+     "can_cast": false,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 6,
+     "max_cooldown": 15,
+     "ultimate": false
+    },
+    "ability3": {
+     "name": "windrunner_focusfire",
+     "level": 1,
+     "can_cast": false,
+     "passive": false,
+     "ability_active": true,
+     "cooldown": 42,
+     "max_cooldown": 51,
+     "ultimate": true
+    }
+   }
+  }
+ },
+ "items": {
+  "team2": {
+   "player0": {
+    "slot0": {
+     "name": "item_sobi_mask",
+     "purchaser": 0,
+     "item_level": 1,
+     "passive": true
+    },
+    "slot1": {
+     "name": "item_boots",
+     "purchaser": 0,
+     "item_level": 1,
+     "passive": true
+    },
+    "slot2": {
+     "name": "item_branches",
+     "purchaser": 0,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "passive": false
+    },
+    "slot3": {
+     "name": "item_magic_stick",
+     "purchaser": 0,
+     "item_level": 1,
+     "can_cast": false,
+     "cooldown": 0,
+     "max_cooldown": 18,
+     "passive": false,
+     "item_charges": 0,
+     "charges": 0
+    },
+    "slot4": {
+     "name": "item_ward_sentry",
+     "purchaser": 0,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "passive": false,
+     "item_charges": 1,
+     "charges": 1
+    },
+    "slot5": {
+     "name": "empty"
+    },
+    "slot6": {
+     "name": "empty"
+    },
+    "slot7": {
+     "name": "empty"
+    },
+    "slot8": {
+     "name": "empty"
+    },
+    "stash0": {
+     "name": "empty"
+    },
+    "stash1": {
+     "name": "empty"
+    },
+    "stash2": {
+     "name": "empty"
+    },
+    "stash3": {
+     "name": "empty"
+    },
+    "stash4": {
+     "name": "empty"
+    },
+    "stash5": {
+     "name": "empty"
+    },
+    "teleport0": {
+     "name": "item_tpscroll",
+     "purchaser": 0,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 81,
+     "passive": false,
+     "item_charges": 1,
+     "charges": 1
+    },
+    "neutral0": {
+     "name": "item_foragers_kit",
+     "purchaser": 0,
+     "item_level": 1,
+     "passive": true
+    },
+    "neutral1": {
+     "name": "item_enhancement_mystical",
+     "purchaser": 0,
+     "item_level": 1,
+     "passive": true
+    },
+    "preserved_neutral6": {
+     "name": "empty"
+    },
+    "preserved_neutral7": {
+     "name": "empty"
+    },
+    "preserved_neutral8": {
+     "name": "empty"
+    },
+    "preserved_neutral9": {
+     "name": "empty"
+    },
+    "preserved_neutral10": {
+     "name": "empty"
+    }
+   },
+   "player1": {
+    "slot0": {
+     "name": "item_urn_of_shadows",
+     "purchaser": 1,
+     "item_level": 1,
+     "can_cast": false,
+     "cooldown": 9,
+     "max_cooldown": 11,
+     "passive": false,
+     "item_charges": 2,
+     "charges": 2
+    },
+    "slot1": {
+     "name": "item_magic_stick",
+     "purchaser": 1,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 18,
+     "passive": false,
+     "item_charges": 8,
+     "charges": 8
+    },
+    "slot2": {
+     "name": "item_tango",
+     "purchaser": 1,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "passive": false,
+     "item_charges": 3,
+     "charges": 3
+    },
+    "slot3": {
+     "name": "item_sobi_mask",
+     "purchaser": 1,
+     "item_level": 1,
+     "passive": true
+    },
+    "slot4": {
+     "name": "item_boots",
+     "purchaser": 1,
+     "item_level": 1,
+     "passive": true
+    },
+    "slot5": {
+     "name": "item_clarity",
+     "purchaser": 1,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "passive": false,
+     "item_charges": 1,
+     "charges": 1
+    },
+    "slot6": {
+     "name": "item_ward_dispenser",
+     "purchaser": 1,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "passive": false,
+     "item_charges": 1,
+     "charges": 1
+    },
+    "slot7": {
+     "name": "empty"
+    },
+    "slot8": {
+     "name": "empty"
+    },
+    "stash0": {
+     "name": "empty"
+    },
+    "stash1": {
+     "name": "empty"
+    },
+    "stash2": {
+     "name": "empty"
+    },
+    "stash3": {
+     "name": "empty"
+    },
+    "stash4": {
+     "name": "empty"
+    },
+    "stash5": {
+     "name": "empty"
+    },
+    "teleport0": {
+     "name": "item_tpscroll",
+     "purchaser": 1,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "passive": false,
+     "item_charges": 1,
+     "charges": 1
+    },
+    "neutral0": {
+     "name": "item_ash_legion_shield",
+     "purchaser": 1,
+     "item_level": 1,
+     "can_cast": false,
+     "cooldown": 30,
+     "max_cooldown": 41,
+     "passive": false
+    },
+    "neutral1": {
+     "name": "item_enhancement_mystical",
+     "purchaser": 1,
+     "item_level": 1,
+     "passive": true
+    },
+    "preserved_neutral6": {
+     "name": "empty"
+    },
+    "preserved_neutral7": {
+     "name": "empty"
+    },
+    "preserved_neutral8": {
+     "name": "empty"
+    },
+    "preserved_neutral9": {
+     "name": "empty"
+    },
+    "preserved_neutral10": {
+     "name": "empty"
+    }
+   },
+   "player2": {
+    "slot0": {
+     "name": "item_phase_boots",
+     "purchaser": 2,
+     "item_level": 1,
+     "can_cast": false,
+     "cooldown": 5,
+     "max_cooldown": 9,
+     "passive": false
+    },
+    "slot1": {
+     "name": "item_soul_ring",
+     "purchaser": 2,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 31,
+     "passive": false
+    },
+    "slot2": {
+     "name": "item_ward_observer",
+     "purchaser": 2,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "passive": false,
+     "item_charges": 1,
+     "charges": 1
+    },
+    "slot3": {
+     "name": "item_wind_lace",
+     "purchaser": 2,
+     "item_level": 1,
+     "passive": true
+    },
+    "slot4": {
+     "name": "item_magic_wand",
+     "purchaser": 2,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 16,
+     "passive": false,
+     "item_charges": 8,
+     "charges": 8
+    },
+    "slot5": {
+     "name": "item_branches",
+     "purchaser": 2,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "passive": false
+    },
+    "slot6": {
+     "name": "empty"
+    },
+    "slot7": {
+     "name": "empty"
+    },
+    "slot8": {
+     "name": "empty"
+    },
+    "stash0": {
+     "name": "item_ogre_axe",
+     "purchaser": 2,
+     "item_level": 1,
+     "passive": true
+    },
+    "stash1": {
+     "name": "empty"
+    },
+    "stash2": {
+     "name": "empty"
+    },
+    "stash3": {
+     "name": "empty"
+    },
+    "stash4": {
+     "name": "empty"
+    },
+    "stash5": {
+     "name": "empty"
+    },
+    "teleport0": {
+     "name": "empty"
+    },
+    "neutral0": {
+     "name": "item_kobold_cup",
+     "purchaser": 2,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "passive": false
+    },
+    "neutral1": {
+     "name": "item_enhancement_brawny",
+     "purchaser": 2,
+     "item_level": 1,
+     "passive": true
+    },
+    "preserved_neutral6": {
+     "name": "empty"
+    },
+    "preserved_neutral7": {
+     "name": "empty"
+    },
+    "preserved_neutral8": {
+     "name": "empty"
+    },
+    "preserved_neutral9": {
+     "name": "empty"
+    },
+    "preserved_neutral10": {
+     "name": "empty"
+    }
+   },
+   "player3": {
+    "slot0": {
+     "name": "item_soul_ring",
+     "purchaser": 3,
+     "item_level": 1,
+     "can_cast": false,
+     "cooldown": 19,
+     "max_cooldown": 31,
+     "passive": false
+    },
+    "slot1": {
+     "name": "item_faerie_fire",
+     "purchaser": 3,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "passive": false
+    },
+    "slot2": {
+     "name": "item_blight_stone",
+     "purchaser": 3,
+     "item_level": 1,
+     "passive": true
+    },
+    "slot3": {
+     "name": "empty"
+    },
+    "slot4": {
+     "name": "item_power_treads",
+     "purchaser": 3,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "passive": false
+    },
+    "slot5": {
+     "name": "item_magic_wand",
+     "purchaser": 3,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 16,
+     "passive": false,
+     "item_charges": 5,
+     "charges": 5
+    },
+    "slot6": {
+     "name": "empty"
+    },
+    "slot7": {
+     "name": "empty"
+    },
+    "slot8": {
+     "name": "empty"
+    },
+    "stash0": {
+     "name": "empty"
+    },
+    "stash1": {
+     "name": "empty"
+    },
+    "stash2": {
+     "name": "empty"
+    },
+    "stash3": {
+     "name": "empty"
+    },
+    "stash4": {
+     "name": "empty"
+    },
+    "stash5": {
+     "name": "empty"
+    },
+    "teleport0": {
+     "name": "item_tpscroll",
+     "purchaser": 3,
+     "item_level": 1,
+     "can_cast": false,
+     "cooldown": 17,
+     "max_cooldown": 81,
+     "passive": false,
+     "item_charges": 1,
+     "charges": 1
+    },
+    "neutral0": {
+     "name": "item_seeds_of_serenity",
+     "purchaser": 3,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 29,
+     "passive": false
+    },
+    "neutral1": {
+     "name": "item_enhancement_alert",
+     "purchaser": 3,
+     "item_level": 1,
+     "passive": true
+    },
+    "preserved_neutral6": {
+     "name": "empty"
+    },
+    "preserved_neutral7": {
+     "name": "empty"
+    },
+    "preserved_neutral8": {
+     "name": "empty"
+    },
+    "preserved_neutral9": {
+     "name": "empty"
+    },
+    "preserved_neutral10": {
+     "name": "empty"
+    }
+   },
+   "player4": {
+    "slot0": {
+     "name": "item_bracer",
+     "purchaser": 4,
+     "item_level": 1,
+     "passive": true
+    },
+    "slot1": {
+     "name": "item_soul_ring",
+     "purchaser": 4,
+     "item_level": 1,
+     "can_cast": false,
+     "cooldown": 3,
+     "max_cooldown": 31,
+     "passive": false
+    },
+    "slot2": {
+     "name": "item_infused_raindrop",
+     "purchaser": 4,
+     "item_level": 1,
+     "passive": true,
+     "item_charges": 1,
+     "charges": 1
+    },
+    "slot3": {
+     "name": "item_phase_boots",
+     "purchaser": 4,
+     "item_level": 1,
+     "can_cast": false,
+     "cooldown": 1,
+     "max_cooldown": 9,
+     "passive": false
+    },
+    "slot4": {
+     "name": "item_magic_wand",
+     "purchaser": 4,
+     "item_level": 1,
+     "can_cast": false,
+     "cooldown": 0,
+     "max_cooldown": 16,
+     "passive": false,
+     "item_charges": 0,
+     "charges": 0
+    },
+    "slot5": {
+     "name": "item_ogre_axe",
+     "purchaser": 4,
+     "item_level": 1,
+     "passive": true
+    },
+    "slot6": {
+     "name": "item_clarity",
+     "purchaser": 4,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "passive": false,
+     "item_charges": 1,
+     "charges": 1
+    },
+    "slot7": {
+     "name": "empty"
+    },
+    "slot8": {
+     "name": "empty"
+    },
+    "stash0": {
+     "name": "empty"
+    },
+    "stash1": {
+     "name": "empty"
+    },
+    "stash2": {
+     "name": "empty"
+    },
+    "stash3": {
+     "name": "empty"
+    },
+    "stash4": {
+     "name": "empty"
+    },
+    "stash5": {
+     "name": "empty"
+    },
+    "teleport0": {
+     "name": "item_tpscroll",
+     "purchaser": 4,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "passive": false,
+     "item_charges": 1,
+     "charges": 1
+    },
+    "neutral0": {
+     "name": "item_weighted_dice",
+     "purchaser": 4,
+     "item_level": 1,
+     "passive": true
+    },
+    "neutral1": {
+     "name": "item_enhancement_brawny",
+     "purchaser": 4,
+     "item_level": 1,
+     "passive": true
+    },
+    "preserved_neutral6": {
+     "name": "empty"
+    },
+    "preserved_neutral7": {
+     "name": "empty"
+    },
+    "preserved_neutral8": {
+     "name": "empty"
+    },
+    "preserved_neutral9": {
+     "name": "empty"
+    },
+    "preserved_neutral10": {
+     "name": "empty"
+    }
+   }
+  },
+  "team3": {
+   "player5": {
+    "slot0": {
+     "name": "item_boots",
+     "purchaser": 5,
+     "item_level": 1,
+     "passive": true
+    },
+    "slot1": {
+     "name": "empty"
+    },
+    "slot2": {
+     "name": "item_soul_ring",
+     "purchaser": 5,
+     "item_level": 1,
+     "can_cast": false,
+     "cooldown": 2,
+     "max_cooldown": 31,
+     "passive": false
+    },
+    "slot3": {
+     "name": "item_bottle",
+     "purchaser": 5,
+     "item_level": 1,
+     "contains_rune": "empty",
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 1,
+     "passive": false,
+     "item_charges": 0,
+     "charges": 0
+    },
+    "slot4": {
+     "name": "item_magic_wand",
+     "purchaser": 5,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 16,
+     "passive": false,
+     "item_charges": 2,
+     "charges": 2
+    },
+    "slot5": {
+     "name": "empty"
+    },
+    "slot6": {
+     "name": "empty"
+    },
+    "slot7": {
+     "name": "empty"
+    },
+    "slot8": {
+     "name": "empty"
+    },
+    "stash0": {
+     "name": "empty"
+    },
+    "stash1": {
+     "name": "empty"
+    },
+    "stash2": {
+     "name": "empty"
+    },
+    "stash3": {
+     "name": "empty"
+    },
+    "stash4": {
+     "name": "empty"
+    },
+    "stash5": {
+     "name": "empty"
+    },
+    "teleport0": {
+     "name": "empty"
+    },
+    "neutral0": {
+     "name": "item_chipped_vest",
+     "purchaser": 5,
+     "item_level": 1,
+     "passive": true
+    },
+    "neutral1": {
+     "name": "item_enhancement_quickened",
+     "purchaser": 5,
+     "item_level": 1,
+     "passive": true
+    },
+    "preserved_neutral6": {
+     "name": "empty"
+    },
+    "preserved_neutral7": {
+     "name": "empty"
+    },
+    "preserved_neutral8": {
+     "name": "empty"
+    },
+    "preserved_neutral9": {
+     "name": "empty"
+    },
+    "preserved_neutral10": {
+     "name": "empty"
+    }
+   },
+   "player6": {
+    "slot0": {
+     "name": "item_magic_stick",
+     "purchaser": 6,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 18,
+     "passive": false,
+     "item_charges": 8,
+     "charges": 8
+    },
+    "slot1": {
+     "name": "empty"
+    },
+    "slot2": {
+     "name": "item_ward_sentry",
+     "purchaser": 6,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "passive": false,
+     "item_charges": 1,
+     "charges": 1
+    },
+    "slot3": {
+     "name": "item_ring_of_basilius",
+     "purchaser": 6,
+     "item_level": 1,
+     "passive": true
+    },
+    "slot4": {
+     "name": "empty"
+    },
+    "slot5": {
+     "name": "item_boots",
+     "purchaser": 6,
+     "item_level": 1,
+     "passive": true
+    },
+    "slot6": {
+     "name": "item_clarity",
+     "purchaser": 6,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "passive": false,
+     "item_charges": 1,
+     "charges": 1
+    },
+    "slot7": {
+     "name": "item_branches",
+     "purchaser": 6,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "passive": false
+    },
+    "slot8": {
+     "name": "empty"
+    },
+    "stash0": {
+     "name": "empty"
+    },
+    "stash1": {
+     "name": "empty"
+    },
+    "stash2": {
+     "name": "empty"
+    },
+    "stash3": {
+     "name": "empty"
+    },
+    "stash4": {
+     "name": "empty"
+    },
+    "stash5": {
+     "name": "empty"
+    },
+    "teleport0": {
+     "name": "item_tpscroll",
+     "purchaser": 6,
+     "item_level": 1,
+     "can_cast": false,
+     "cooldown": 22,
+     "max_cooldown": 81,
+     "passive": false,
+     "item_charges": 2,
+     "charges": 2
+    },
+    "neutral0": {
+     "name": "empty"
+    },
+    "neutral1": {
+     "name": "empty"
+    },
+    "preserved_neutral6": {
+     "name": "empty"
+    },
+    "preserved_neutral7": {
+     "name": "empty"
+    },
+    "preserved_neutral8": {
+     "name": "empty"
+    },
+    "preserved_neutral9": {
+     "name": "empty"
+    },
+    "preserved_neutral10": {
+     "name": "empty"
+    }
+   },
+   "player7": {
+    "slot0": {
+     "name": "item_wraith_band",
+     "purchaser": 7,
+     "item_level": 1,
+     "passive": true
+    },
+    "slot1": {
+     "name": "item_magic_wand",
+     "purchaser": 7,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 16,
+     "passive": false,
+     "item_charges": 2,
+     "charges": 2
+    },
+    "slot2": {
+     "name": "item_blade_of_alacrity",
+     "purchaser": 7,
+     "item_level": 1,
+     "passive": true
+    },
+    "slot3": {
+     "name": "item_wraith_band",
+     "purchaser": 7,
+     "item_level": 1,
+     "passive": true
+    },
+    "slot4": {
+     "name": "empty"
+    },
+    "slot5": {
+     "name": "item_power_treads",
+     "purchaser": 7,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "passive": false
+    },
+    "slot6": {
+     "name": "empty"
+    },
+    "slot7": {
+     "name": "empty"
+    },
+    "slot8": {
+     "name": "empty"
+    },
+    "stash0": {
+     "name": "item_robe",
+     "purchaser": 7,
+     "item_level": 1,
+     "passive": true
+    },
+    "stash1": {
+     "name": "empty"
+    },
+    "stash2": {
+     "name": "empty"
+    },
+    "stash3": {
+     "name": "empty"
+    },
+    "stash4": {
+     "name": "empty"
+    },
+    "stash5": {
+     "name": "empty"
+    },
+    "teleport0": {
+     "name": "item_tpscroll",
+     "purchaser": 7,
+     "item_level": 1,
+     "can_cast": false,
+     "cooldown": 48,
+     "max_cooldown": 81,
+     "passive": false,
+     "item_charges": 1,
+     "charges": 1
+    },
+    "neutral0": {
+     "name": "empty"
+    },
+    "neutral1": {
+     "name": "empty"
+    },
+    "preserved_neutral6": {
+     "name": "empty"
+    },
+    "preserved_neutral7": {
+     "name": "empty"
+    },
+    "preserved_neutral8": {
+     "name": "empty"
+    },
+    "preserved_neutral9": {
+     "name": "empty"
+    },
+    "preserved_neutral10": {
+     "name": "empty"
+    }
+   },
+   "player8": {
+    "slot0": {
+     "name": "empty"
+    },
+    "slot1": {
+     "name": "item_branches",
+     "purchaser": 8,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "passive": false
+    },
+    "slot2": {
+     "name": "item_phase_boots",
+     "purchaser": 8,
+     "item_level": 1,
+     "can_cast": false,
+     "cooldown": 8,
+     "max_cooldown": 9,
+     "passive": false
+    },
+    "slot3": {
+     "name": "item_wraith_band",
+     "purchaser": 8,
+     "item_level": 1,
+     "passive": true
+    },
+    "slot4": {
+     "name": "item_branches",
+     "purchaser": 8,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "passive": false
+    },
+    "slot5": {
+     "name": "item_wraith_band",
+     "purchaser": 8,
+     "item_level": 1,
+     "passive": true
+    },
+    "slot6": {
+     "name": "empty"
+    },
+    "slot7": {
+     "name": "empty"
+    },
+    "slot8": {
+     "name": "empty"
+    },
+    "stash0": {
+     "name": "empty"
+    },
+    "stash1": {
+     "name": "empty"
+    },
+    "stash2": {
+     "name": "empty"
+    },
+    "stash3": {
+     "name": "empty"
+    },
+    "stash4": {
+     "name": "empty"
+    },
+    "stash5": {
+     "name": "empty"
+    },
+    "teleport0": {
+     "name": "item_tpscroll",
+     "purchaser": 8,
+     "item_level": 1,
+     "can_cast": false,
+     "cooldown": 35,
+     "max_cooldown": 81,
+     "passive": false,
+     "item_charges": 2,
+     "charges": 2
+    },
+    "neutral0": {
+     "name": "item_polliwog_charm",
+     "purchaser": 8,
+     "item_level": 1,
+     "can_cast": false,
+     "cooldown": 2,
+     "max_cooldown": 36,
+     "passive": false
+    },
+    "neutral1": {
+     "name": "item_enhancement_mystical",
+     "purchaser": 8,
+     "item_level": 1,
+     "passive": true
+    },
+    "preserved_neutral6": {
+     "name": "empty"
+    },
+    "preserved_neutral7": {
+     "name": "empty"
+    },
+    "preserved_neutral8": {
+     "name": "empty"
+    },
+    "preserved_neutral9": {
+     "name": "empty"
+    },
+    "preserved_neutral10": {
+     "name": "empty"
+    }
+   },
+   "player9": {
+    "slot0": {
+     "name": "item_magic_wand",
+     "purchaser": 9,
+     "item_level": 1,
+     "can_cast": false,
+     "cooldown": 13,
+     "max_cooldown": 16,
+     "passive": false,
+     "item_charges": 0,
+     "charges": 0
+    },
+    "slot1": {
+     "name": "item_boots",
+     "purchaser": 9,
+     "item_level": 1,
+     "passive": true
+    },
+    "slot2": {
+     "name": "item_urn_of_shadows",
+     "purchaser": 9,
+     "item_level": 1,
+     "can_cast": false,
+     "cooldown": 3,
+     "max_cooldown": 11,
+     "passive": false,
+     "item_charges": 1,
+     "charges": 1
+    },
+    "slot3": {
+     "name": "empty"
+    },
+    "slot4": {
+     "name": "empty"
+    },
+    "slot5": {
+     "name": "item_ward_observer",
+     "purchaser": 9,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "passive": false,
+     "item_charges": 1,
+     "charges": 1
+    },
+    "slot6": {
+     "name": "item_smoke_of_deceit",
+     "purchaser": 9,
+     "item_level": 1,
+     "can_cast": true,
+     "cooldown": 0,
+     "max_cooldown": 0,
+     "passive": false,
+     "item_charges": 1,
+     "charges": 1
+    },
+    "slot7": {
+     "name": "empty"
+    },
+    "slot8": {
+     "name": "empty"
+    },
+    "stash0": {
+     "name": "empty"
+    },
+    "stash1": {
+     "name": "empty"
+    },
+    "stash2": {
+     "name": "empty"
+    },
+    "stash3": {
+     "name": "empty"
+    },
+    "stash4": {
+     "name": "empty"
+    },
+    "stash5": {
+     "name": "empty"
+    },
+    "teleport0": {
+     "name": "item_tpscroll",
+     "purchaser": 9,
+     "item_level": 1,
+     "can_cast": false,
+     "cooldown": 66,
+     "max_cooldown": 80,
+     "passive": false,
+     "item_charges": 1,
+     "charges": 1
+    },
+    "neutral0": {
+     "name": "empty"
+    },
+    "neutral1": {
+     "name": "empty"
+    },
+    "preserved_neutral6": {
+     "name": "empty"
+    },
+    "preserved_neutral7": {
+     "name": "empty"
+    },
+    "preserved_neutral8": {
+     "name": "empty"
+    },
+    "preserved_neutral9": {
+     "name": "empty"
+    },
+    "preserved_neutral10": {
+     "name": "empty"
+    }
+   }
+  }
+ },
+ "buildings": {
+  "radiant": {
+   "dota_goodguys_tower2_top": {
+    "health": 2500,
+    "max_health": 2500
+   },
+   "dota_goodguys_tower3_top": {
+    "health": 2500,
+    "max_health": 2500
+   },
+   "dota_goodguys_tower1_mid": {
+    "health": 1583,
+    "max_health": 1800
+   },
+   "dota_goodguys_tower2_mid": {
+    "health": 2500,
+    "max_health": 2500
+   },
+   "dota_goodguys_tower3_mid": {
+    "health": 2500,
+    "max_health": 2500
+   },
+   "dota_goodguys_tower1_bot": {
+    "health": 1538,
+    "max_health": 1800
+   },
+   "dota_goodguys_tower2_bot": {
+    "health": 2500,
+    "max_health": 2500
+   },
+   "dota_goodguys_tower3_bot": {
+    "health": 2500,
+    "max_health": 2500
+   },
+   "dota_goodguys_tower4_top": {
+    "health": 2600,
+    "max_health": 2600
+   },
+   "dota_goodguys_tower4_bot": {
+    "health": 2600,
+    "max_health": 2600
+   },
+   "good_rax_melee_top": {
+    "health": 2200,
+    "max_health": 2200
+   },
+   "good_rax_range_top": {
+    "health": 1300,
+    "max_health": 1300
+   },
+   "good_rax_melee_mid": {
+    "health": 2200,
+    "max_health": 2200
+   },
+   "good_rax_range_mid": {
+    "health": 1300,
+    "max_health": 1300
+   },
+   "good_rax_melee_bot": {
+    "health": 2200,
+    "max_health": 2200
+   },
+   "good_rax_range_bot": {
+    "health": 1300,
+    "max_health": 1300
+   },
+   "dota_goodguys_fort": {
+    "health": 4500,
+    "max_health": 4500
+   }
+  },
+  "dire": {
+   "dota_badguys_tower1_top": {
+    "health": 1132,
+    "max_health": 1800
+   },
+   "dota_badguys_tower2_top": {
+    "health": 2500,
+    "max_health": 2500
+   },
+   "dota_badguys_tower3_top": {
+    "health": 2500,
+    "max_health": 2500
+   },
+   "dota_badguys_tower1_mid": {
+    "health": 1675,
+    "max_health": 1800
+   },
+   "dota_badguys_tower2_mid": {
+    "health": 2500,
+    "max_health": 2500
+   },
+   "dota_badguys_tower3_mid": {
+    "health": 2500,
+    "max_health": 2500
+   },
+   "dota_badguys_tower1_bot": {
+    "health": 1227,
+    "max_health": 1800
+   },
+   "dota_badguys_tower2_bot": {
+    "health": 2500,
+    "max_health": 2500
+   },
+   "dota_badguys_tower3_bot": {
+    "health": 2500,
+    "max_health": 2500
+   },
+   "dota_badguys_tower4_top": {
+    "health": 2600,
+    "max_health": 2600
+   },
+   "dota_badguys_tower4_bot": {
+    "health": 2600,
+    "max_health": 2600
+   },
+   "bad_rax_melee_top": {
+    "health": 2200,
+    "max_health": 2200
+   },
+   "bad_rax_range_top": {
+    "health": 1300,
+    "max_health": 1300
+   },
+   "bad_rax_melee_mid": {
+    "health": 2200,
+    "max_health": 2200
+   },
+   "bad_rax_range_mid": {
+    "health": 1300,
+    "max_health": 1300
+   },
+   "bad_rax_melee_bot": {
+    "health": 2200,
+    "max_health": 2200
+   },
+   "bad_rax_range_bot": {
+    "health": 1300,
+    "max_health": 1300
+   },
+   "dota_badguys_fort": {
+    "health": 4500,
+    "max_health": 4500
+   }
+  }
+ },
+ "draft": {},
+ "events": [
+  {
+   "game_time": 869,
+   "event_type": "generic_event",
+   "data": "{\"type\":\"CHAT_MESSAGE_STREAK_KILL\",\"value\":320,\"playerid1\":1,\"playerid2\":3,\"playerid3\":1,\"playerid4\":9,\"playerid5\":4,\"playerid6\":-1,\"value2\":0,\"value3\":4294967295,\"time\":652.833374}"
+  },
+  {
+   "game_time": 869,
+   "event_type": "generic_event",
+   "data": "{\"type\":\"CHAT_MESSAGE_HERO_KILL\",\"value\":320,\"playerid1\":9,\"playerid2\":1,\"playerid3\":-1,\"playerid4\":-1,\"playerid5\":-1,\"playerid6\":-1,\"value2\":120,\"value3\":2,\"time\":652.833374}"
+  },
+  {
+   "game_time": 861,
+   "event_type": "generic_event",
+   "data": "{\"type\":\"CHAT_MESSAGE_ITEM_PURCHASE\",\"value\":1,\"playerid1\":5,\"playerid2\":-1,\"time\":644}"
+  },
+  {
+   "game_time": 852,
+   "event_type": "generic_event",
+   "data": "{\"type\":\"CHAT_MESSAGE_ITEM_PURCHASE\",\"value\":188,\"playerid1\":0,\"playerid2\":-1,\"time\":635.300049}"
+  }
+ ],
+ "roshan": {
+  "health": 7300,
+  "max_health": 7300,
+  "alive": true,
+  "spawn_phase": 0,
+  "phase_time_remaining": 0,
+  "xpos": -3194,
+  "ypos": 2394,
+  "yaw": 322,
+  "items_drop": {
+   "item0": "item_aegis"
+  }
+ },
+ "couriers": {
+  "courier0": {
+   "health": 8,
+   "max_health": 8,
+   "alive": true,
+   "respawn_time_remaining": 0,
+   "xpos": 4023,
+   "ypos": 3815,
+   "yaw": -142,
+   "owner": 5,
+   "flying_upgrade": true,
+   "shield": false,
+   "boost": false,
+   "items": {
+    "item0": {
+     "owner": 5,
+     "name": "item_tpscroll"
+    },
+    "item1": {
+     "owner": 5,
+     "name": "item_blink"
+    }
+   }
+  },
+  "courier1": {
+   "health": 8,
+   "max_health": 8,
+   "alive": true,
+   "respawn_time_remaining": 0,
+   "xpos": -1333,
+   "ypos": 2528,
+   "yaw": -85,
+   "owner": 6,
+   "flying_upgrade": true,
+   "shield": false,
+   "boost": false,
+   "items": {
+    "item0": {
+     "owner": 6,
+     "name": "item_wizard_hat"
+    },
+    "item1": {
+     "owner": 6,
+     "name": "item_ward_observer"
+    },
+    "item6": {
+     "owner": 6,
+     "name": "item_recipe_arcane_boots"
+    }
+   }
+  },
+  "courier2": {
+   "health": 8,
+   "max_health": 8,
+   "alive": true,
+   "respawn_time_remaining": 0,
+   "xpos": 6616,
+   "ypos": 5968,
+   "yaw": -139,
+   "owner": 7,
+   "flying_upgrade": true,
+   "shield": false,
+   "boost": false,
+   "items": {}
+  },
+  "courier3": {
+   "health": 8,
+   "max_health": 8,
+   "alive": true,
+   "respawn_time_remaining": 0,
+   "xpos": 6503,
+   "ypos": 6062,
+   "yaw": -137,
+   "owner": 8,
+   "flying_upgrade": true,
+   "shield": false,
+   "boost": false,
+   "items": {}
+  },
+  "courier4": {
+   "health": 8,
+   "max_health": 8,
+   "alive": true,
+   "respawn_time_remaining": 0,
+   "xpos": 6416,
+   "ypos": 6192,
+   "yaw": -136,
+   "owner": 9,
+   "flying_upgrade": true,
+   "shield": false,
+   "boost": false,
+   "items": {}
+  },
+  "courier5": {
+   "health": 8,
+   "max_health": 8,
+   "alive": true,
+   "respawn_time_remaining": 0,
+   "xpos": -2418,
+   "ypos": -3767,
+   "yaw": 49,
+   "owner": 0,
+   "flying_upgrade": true,
+   "shield": false,
+   "boost": false,
+   "items": {
+    "item0": {
+     "owner": 0,
+     "name": "item_infused_raindrop"
+    },
+    "item1": {
+     "owner": 0,
+     "name": "item_mantle"
+    },
+    "item2": {
+     "owner": 0,
+     "name": "item_smoke_of_deceit"
+    },
+    "item3": {
+     "owner": 0,
+     "name": "item_clarity"
+    }
+   }
+  },
+  "courier6": {
+   "health": 8,
+   "max_health": 8,
+   "alive": true,
+   "respawn_time_remaining": 0,
+   "xpos": -877,
+   "ypos": -1782,
+   "yaw": -144,
+   "owner": 1,
+   "flying_upgrade": true,
+   "shield": false,
+   "boost": false,
+   "items": {}
+  },
+  "courier7": {
+   "health": 8,
+   "max_health": 8,
+   "alive": true,
+   "respawn_time_remaining": 0,
+   "xpos": -6928,
+   "ypos": -6416,
+   "yaw": 42,
+   "owner": 2,
+   "flying_upgrade": true,
+   "shield": false,
+   "boost": false,
+   "items": {}
+  },
+  "courier8": {
+   "health": 8,
+   "max_health": 8,
+   "alive": true,
+   "respawn_time_remaining": 0,
+   "xpos": -6760,
+   "ypos": -6496,
+   "yaw": 43,
+   "owner": 3,
+   "flying_upgrade": true,
+   "shield": false,
+   "boost": false,
+   "items": {}
+  },
+  "courier9": {
+   "health": 8,
+   "max_health": 8,
+   "alive": true,
+   "respawn_time_remaining": 0,
+   "xpos": -6688,
+   "ypos": -6616,
+   "yaw": 43,
+   "owner": 4,
+   "flying_upgrade": true,
+   "shield": false,
+   "boost": false,
+   "items": {}
+  }
+ },
+ "neutralitems": {
+  "max_madstone": 6,
+  "tier0": {
+   "tier": 0,
+   "drop_after_time": 0,
+   "madstone_required": 6,
+   "escalating_recraft_cost": 0
+  },
+  "tier1": {
+   "tier": 1,
+   "drop_after_time": 900,
+   "madstone_required": 10,
+   "escalating_recraft_cost": 0
+  },
+  "tier2": {
+   "tier": 2,
+   "drop_after_time": 1800,
+   "madstone_required": 10,
+   "escalating_recraft_cost": 0
+  },
+  "tier3": {
+   "tier": 3,
+   "drop_after_time": 3000,
+   "madstone_required": 14,
+   "escalating_recraft_cost": 6
+  },
+  "team2": {
+   "player0": {
+    "current_madstone": 0,
+    "total_madstone": 6,
+    "crafting_tier": 1,
+    "tier0": {
+     "tier": 0,
+     "times_crafted": 1,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_chipped_vest",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_weighted_dice",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_foragers_kit",
+       "selected": true
+      },
+      "choice3": {
+       "item_name": "item_stonefeather_satchel",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_vital",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_mystical",
+       "item_level": 1,
+       "selected": true
+      },
+      "choice3": {
+       "item_name": "item_enhancement_tough",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    },
+    "tier1": {
+     "tier": 1,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_safety_bubble",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_jidi_pollen_bag",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_defiant_shell",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_mana_draught",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_vital",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_mystical",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_tough",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_keen_eyed",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    },
+    "tier2": {
+     "tier": 2,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_idol_of_screeauk",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_rattlecage",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_ceremonial_robe",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_serrated_shiv",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_greedy",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_mystical",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_tough",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_keen_eyed",
+       "item_level": 2,
+       "selected": false
+      }
+     }
+    },
+    "tier3": {
+     "tier": 3,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_minotaur_horn",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_divine_regalia",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_conjurers_catalyst",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_riftshadow_prism",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_timeless",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_evolved",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_fleetfooted",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_vampiric",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_feverish",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    }
+   },
+   "player1": {
+    "current_madstone": 0,
+    "total_madstone": 6,
+    "crafting_tier": 1,
+    "tier0": {
+     "tier": 0,
+     "times_crafted": 1,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_ash_legion_shield",
+       "selected": true
+      },
+      "choice1": {
+       "item_name": "item_weighted_dice",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_polliwog_charm",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_stonefeather_satchel",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_vital",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_mystical",
+       "item_level": 1,
+       "selected": true
+      },
+      "choice3": {
+       "item_name": "item_enhancement_tough",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    },
+    "tier1": {
+     "tier": 1,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_psychic_headband",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_brick",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_imp_claw",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_partisans_brand",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_vital",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_mystical",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_tough",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_keen_eyed",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    },
+    "tier2": {
+     "tier": 2,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_prophets_pendulum",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_stormcrafter",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_harmonizer",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_revenants_brooch",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_greedy",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_mystical",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_tough",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_keen_eyed",
+       "item_level": 2,
+       "selected": false
+      }
+     }
+    },
+    "tier3": {
+     "tier": 3,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_flicker",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_heavy_blade",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_conjurers_catalyst",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_giants_ring",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_timeless",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_evolved",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_fleetfooted",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_vampiric",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_feverish",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    }
+   },
+   "player2": {
+    "current_madstone": 0,
+    "total_madstone": 6,
+    "crafting_tier": 1,
+    "tier0": {
+     "tier": 0,
+     "times_crafted": 1,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_possessed_mask",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_weighted_dice",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_polliwog_charm",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_kobold_cup",
+       "selected": true
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_vital",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_brawny",
+       "item_level": 1,
+       "selected": true
+      },
+      "choice3": {
+       "item_name": "item_enhancement_tough",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    },
+    "tier1": {
+     "tier": 1,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_safety_bubble",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_jidi_pollen_bag",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_imp_claw",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_partisans_brand",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_vital",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_brawny",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_tough",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_crude",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    },
+    "tier2": {
+     "tier": 2,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_prophets_pendulum",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_stormcrafter",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_harmonizer",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_vile_phial",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_greedy",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_brawny",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_tough",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_crude",
+       "item_level": 2,
+       "selected": false
+      }
+     }
+    },
+    "tier3": {
+     "tier": 3,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_minotaur_horn",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_divine_regalia",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_conjurers_catalyst",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_riftshadow_prism",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_timeless",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_evolved",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_fleetfooted",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_vampiric",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_hulking",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    }
+   },
+   "player3": {
+    "current_madstone": 0,
+    "total_madstone": 6,
+    "crafting_tier": 1,
+    "tier0": {
+     "tier": 0,
+     "times_crafted": 1,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_ash_legion_shield",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_red_ledger",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_seeds_of_serenity",
+       "selected": true
+      },
+      "choice3": {
+       "item_name": "item_kobold_cup",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_vital",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_alert",
+       "item_level": 1,
+       "selected": true
+      },
+      "choice3": {
+       "item_name": "item_enhancement_brawny",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    },
+    "tier1": {
+     "tier": 1,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_metamorphic_mandible",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_jidi_pollen_bag",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_imp_claw",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_mana_draught",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_vital",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_alert",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_brawny",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_nimble",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    },
+    "tier2": {
+     "tier": 2,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_dandelion_amulet",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_rattlecage",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_ceremonial_robe",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_serrated_shiv",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_greedy",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_alert",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_brawny",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_nimble",
+       "item_level": 2,
+       "selected": false
+      }
+     }
+    },
+    "tier3": {
+     "tier": 3,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_flicker",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_mind_breaker",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_dezun_bloodrite",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_demonicon",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_timeless",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_evolved",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_fleetfooted",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_vampiric",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_audacious",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    }
+   },
+   "player4": {
+    "current_madstone": 0,
+    "total_madstone": 6,
+    "crafting_tier": 1,
+    "tier0": {
+     "tier": 0,
+     "times_crafted": 1,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_possessed_mask",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_weighted_dice",
+       "selected": true
+      },
+      "choice2": {
+       "item_name": "item_polliwog_charm",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_stonefeather_satchel",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_vital",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_brawny",
+       "item_level": 1,
+       "selected": true
+      },
+      "choice3": {
+       "item_name": "item_enhancement_tough",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    },
+    "tier1": {
+     "tier": 1,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_metamorphic_mandible",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_brick",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_gunpowder_gauntlets",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_spellslinger",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_vital",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_brawny",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_tough",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_crude",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    },
+    "tier2": {
+     "tier": 2,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_idol_of_screeauk",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_rattlecage",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_ceremonial_robe",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_vile_phial",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_greedy",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_brawny",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_tough",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_crude",
+       "item_level": 2,
+       "selected": false
+      }
+     }
+    },
+    "tier3": {
+     "tier": 3,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_minotaur_horn",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_mind_breaker",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_dezun_bloodrite",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_giants_ring",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_timeless",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_evolved",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_fleetfooted",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_vampiric",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_hulking",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    }
+   }
+  },
+  "team3": {
+   "player5": {
+    "current_madstone": 0,
+    "total_madstone": 6,
+    "crafting_tier": 1,
+    "tier0": {
+     "tier": 0,
+     "times_crafted": 1,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_chipped_vest",
+       "selected": true
+      },
+      "choice1": {
+       "item_name": "item_red_ledger",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_foragers_kit",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_kobold_cup",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 1,
+       "selected": true
+      },
+      "choice1": {
+       "item_name": "item_enhancement_vital",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_brawny",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_tough",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    },
+    "tier1": {
+     "tier": 1,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_metamorphic_mandible",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_brick",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_gunpowder_gauntlets",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_mana_draught",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_vital",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_brawny",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_tough",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_crude",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    },
+    "tier2": {
+     "tier": 2,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_idol_of_screeauk",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_balmhook",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_harmonizer",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_revenants_brooch",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_greedy",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_brawny",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_tough",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_crude",
+       "item_level": 2,
+       "selected": false
+      }
+     }
+    },
+    "tier3": {
+     "tier": 3,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_minotaur_horn",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_divine_regalia",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_helm_of_the_hivemind",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_riftshadow_prism",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_timeless",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_evolved",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_fleetfooted",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_vampiric",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_hulking",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    }
+   },
+   "player6": {
+    "current_madstone": 5,
+    "total_madstone": 5,
+    "crafting_tier": 0,
+    "tier0": {
+     "tier": 0,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_possessed_mask",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_weighted_dice",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_polliwog_charm",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_kobold_cup",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_vital",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_mystical",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_tough",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    },
+    "tier1": {
+     "tier": 1,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_safety_bubble",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_jidi_pollen_bag",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_imp_claw",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_mana_draught",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_vital",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_mystical",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_tough",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_keen_eyed",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    },
+    "tier2": {
+     "tier": 2,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_idol_of_screeauk",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_balmhook",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_ceremonial_robe",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_serrated_shiv",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_greedy",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_mystical",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_tough",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_keen_eyed",
+       "item_level": 2,
+       "selected": false
+      }
+     }
+    },
+    "tier3": {
+     "tier": 3,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_fallen_sky",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_divine_regalia",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_helm_of_the_hivemind",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_riftshadow_prism",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_timeless",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_evolved",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_fleetfooted",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_vampiric",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_feverish",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    }
+   },
+   "player7": {
+    "current_madstone": 4,
+    "total_madstone": 4,
+    "crafting_tier": 0,
+    "tier0": {
+     "tier": 0,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_possessed_mask",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_dormant_curio",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_polliwog_charm",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_pogo_stick",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_vital",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_alert",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_brawny",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    },
+    "tier1": {
+     "tier": 1,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_metamorphic_mandible",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_brick",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_imp_claw",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_partisans_brand",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_vital",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_alert",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_brawny",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_nimble",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    },
+    "tier2": {
+     "tier": 2,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_dandelion_amulet",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_stormcrafter",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_harmonizer",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_revenants_brooch",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_greedy",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_alert",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_brawny",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_nimble",
+       "item_level": 2,
+       "selected": false
+      }
+     }
+    },
+    "tier3": {
+     "tier": 3,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_fallen_sky",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_heavy_blade",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_dezun_bloodrite",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_demonicon",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_timeless",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_evolved",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_fleetfooted",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_vampiric",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_audacious",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    }
+   },
+   "player8": {
+    "current_madstone": 0,
+    "total_madstone": 6,
+    "crafting_tier": 1,
+    "tier0": {
+     "tier": 0,
+     "times_crafted": 1,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_chipped_vest",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_weighted_dice",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_polliwog_charm",
+       "selected": true
+      },
+      "choice3": {
+       "item_name": "item_kobold_cup",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_vital",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_alert",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_mystical",
+       "item_level": 1,
+       "selected": true
+      }
+     }
+    },
+    "tier1": {
+     "tier": 1,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_safety_bubble",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_jidi_pollen_bag",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_gunpowder_gauntlets",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_spellslinger",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_vital",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_alert",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_mystical",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_titanic",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    },
+    "tier2": {
+     "tier": 2,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_idol_of_screeauk",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_stormcrafter",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enchanters_bauble",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_serrated_shiv",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_greedy",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_alert",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_mystical",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_titanic",
+       "item_level": 2,
+       "selected": false
+      }
+     }
+    },
+    "tier3": {
+     "tier": 3,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_flicker",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_divine_regalia",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_conjurers_catalyst",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_giants_ring",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_timeless",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_evolved",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_fleetfooted",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_vampiric",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_manic",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    }
+   },
+   "player9": {
+    "current_madstone": 3,
+    "total_madstone": 3,
+    "crafting_tier": 0,
+    "tier0": {
+     "tier": 0,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_chipped_vest",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_weighted_dice",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_polliwog_charm",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_stonefeather_satchel",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_vital",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_alert",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_mystical",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    },
+    "tier1": {
+     "tier": 1,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_psychic_headband",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_jidi_pollen_bag",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_gunpowder_gauntlets",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_mana_draught",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_vital",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_alert",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_mystical",
+       "item_level": 2,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_titanic",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    },
+    "tier2": {
+     "tier": 2,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_prophets_pendulum",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_stormcrafter",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_harmonizer",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_serrated_shiv",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_quickened",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_greedy",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_alert",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_mystical",
+       "item_level": 3,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_titanic",
+       "item_level": 2,
+       "selected": false
+      }
+     }
+    },
+    "tier3": {
+     "tier": 3,
+     "times_crafted": 0,
+     "trinket_choices": {
+      "choice0": {
+       "item_name": "item_fallen_sky",
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_divine_regalia",
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_dezun_bloodrite",
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_giants_ring",
+       "selected": false
+      }
+     },
+     "enchantment_choices": {
+      "choice0": {
+       "item_name": "item_enhancement_timeless",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice1": {
+       "item_name": "item_enhancement_evolved",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice2": {
+       "item_name": "item_enhancement_fleetfooted",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice3": {
+       "item_name": "item_enhancement_vampiric",
+       "item_level": 1,
+       "selected": false
+      },
+      "choice4": {
+       "item_name": "item_enhancement_manic",
+       "item_level": 1,
+       "selected": false
+      }
+     }
+    }
+   }
+  }
+ },
+ "minimap": {
+  "o0": {
+   "xpos": -5838,
+   "ypos": -4292,
+   "image": "minimap_miscbuilding",
+   "team": 2,
+   "yaw": 221,
+   "unitname": "npc_dota_goodguys_fillers",
+   "visionrange": 900
+  },
+  "o1": {
+   "xpos": 7308,
+   "ypos": 6056,
+   "image": "minimap_plaincircle",
+   "team": 3,
+   "yaw": 177,
+   "unitname": "",
+   "visionrange": 575
+  },
+  "o3": {
+   "xpos": 5520,
+   "ypos": 3949,
+   "image": "minimap_miscbuilding",
+   "team": 3,
+   "yaw": 294,
+   "unitname": "npc_dota_badguys_fillers",
+   "visionrange": 900
+  },
+  "o5": {
+   "xpos": 7152,
+   "ypos": 6592,
+   "image": "minimap_ward_obs",
+   "team": 3,
+   "yaw": 142,
+   "unitname": "dota_fountain",
+   "visionrange": 1800
+  },
+  "o18": {
+   "xpos": 7917,
+   "ypos": -1523,
+   "image": "minimap_watcher",
+   "team": 5,
+   "yaw": 0,
+   "unitname": "npc_dota_lantern",
+   "visionrange": 800
+  },
+  "o26": {
+   "xpos": -8088,
+   "ypos": 768,
+   "image": "minimap_plaincircle",
+   "team": 4,
+   "yaw": 315,
+   "unitname": "npc_dota_xp_fountain",
+   "visionrange": 0
+  },
+  "o30": {
+   "xpos": -4672,
+   "ypos": -4552,
+   "image": "minimap_racks45",
+   "team": 2,
+   "yaw": 135,
+   "unitname": "npc_dota_goodguys_melee_rax_mid",
+   "visionrange": 900
+  },
+  "o31": {
+   "xpos": -5060,
+   "ypos": -4199,
+   "image": "minimap_racks45",
+   "team": 2,
+   "yaw": 315,
+   "unitname": "npc_dota_goodguys_range_rax_mid",
+   "visionrange": 900
+  },
+  "o32": {
+   "xpos": -4280,
+   "ypos": -6360,
+   "image": "minimap_racks90",
+   "team": 2,
+   "yaw": 90,
+   "unitname": "npc_dota_goodguys_melee_rax_bot",
+   "visionrange": 900
+  },
+  "o33": {
+   "xpos": -4279,
+   "ypos": -5853,
+   "image": "minimap_racks90",
+   "team": 2,
+   "yaw": 270,
+   "unitname": "npc_dota_goodguys_range_rax_bot",
+   "visionrange": 900
+  },
+  "o107": {
+   "xpos": -3194,
+   "ypos": 2394,
+   "image": "minimap_creep",
+   "team": 4,
+   "yaw": 322,
+   "unitname": "npc_dota_roshan",
+   "visionrange": 1400
+  },
+  "o406": {
+   "xpos": 160,
+   "ypos": 36,
+   "remainingtime": 3.826416015625,
+   "eventduration": 4,
+   "image": "minimap_death"
+  }
+ },
+ "league": {
+  "league_id": 0,
+  "match_id": "1000000000"
+ },
+ "wearables": {
+  "team2": {
+   "player0": {
+    "wearable0": 203,
+    "wearable1": 7656,
+    "wearable2": 7657,
+    "wearable3": 7658,
+    "wearable4": 8632,
+    "wearable5": 544,
+    "wearable6": 674,
+    "wearable7": 790,
+    "wearable8": 791,
+    "wearable9": 816,
+    "wearable10": 14912,
+    "wearable11": 34482
+   },
+   "player1": {
+    "wearable0": 37191,
+    "wearable1": 37188,
+    "wearable2": 37189,
+    "wearable3": 37192,
+    "wearable4": 8632,
+    "wearable5": 816,
+    "wearable6": 790,
+    "wearable7": 791,
+    "wearable8": 792,
+    "wearable9": 793,
+    "wearable10": 13810,
+    "wearable11": 34482
+   },
+   "player2": {
+    "wearable0": 44,
+    "wearable1": 46,
+    "wearable2": 42,
+    "wearable3": 13,
+    "wearable4": 43,
+    "wearable5": 45,
+    "wearable6": 8632,
+    "wearable7": 562,
+    "wearable8": 790,
+    "wearable9": 792,
+    "wearable10": 793,
+    "wearable11": 791,
+    "wearable12": 816,
+    "wearable13": 13817,
+    "wearable14": 647,
+    "wearable15": 34482
+   },
+   "player3": {
+    "wearable0": 36236,
+    "wearable1": 56,
+    "wearable2": 36234,
+    "wearable3": 36233,
+    "wearable4": 36232,
+    "wearable5": 36235,
+    "wearable6": 36237,
+    "wearable7": 8632,
+    "wearable8": 523,
+    "wearable9": 793,
+    "wearable10": 791,
+    "wearable11": 816,
+    "wearable12": 13816,
+    "wearable13": 647,
+    "wearable14": 34482
+   },
+   "player4": {
+    "wearable0": 25716,
+    "wearable1": 25717,
+    "wearable2": 25718,
+    "wearable3": 25715,
+    "wearable4": 23698,
+    "wearable5": 816,
+    "wearable6": 13816,
+    "wearable7": 647,
+    "wearable8": 34482
+   }
+  },
+  "team3": {
+   "player5": {
+    "wearable0": 18244,
+    "wearable1": 34382,
+    "wearable2": 34308,
+    "style2": 0,
+    "wearable3": 34309,
+    "wearable4": 8366,
+    "wearable5": 8632,
+    "wearable6": 12692,
+    "style6": 1,
+    "wearable7": 816,
+    "wearable8": 14912,
+    "wearable9": 647,
+    "wearable10": 34482
+   },
+   "player6": {
+    "wearable0": 7256,
+    "wearable1": 7252,
+    "wearable2": 7229,
+    "wearable3": 7228,
+    "wearable4": 7254,
+    "wearable5": 12956,
+    "wearable6": 7255,
+    "wearable7": 7227,
+    "wearable8": 8632,
+    "wearable9": 790,
+    "wearable10": 791,
+    "wearable11": 792,
+    "wearable12": 816,
+    "wearable13": 14912,
+    "wearable14": 34482
+   },
+   "player7": {
+    "wearable0": 5388,
+    "wearable1": 9460,
+    "wearable2": 7817,
+    "wearable3": 14274,
+    "wearable4": 14267,
+    "wearable5": 8632,
+    "wearable6": 127,
+    "wearable7": 791,
+    "wearable8": 792,
+    "wearable9": 793,
+    "wearable10": 816,
+    "wearable11": 13816,
+    "wearable12": 34482
+   },
+   "player8": {
+    "wearable0": 19419,
+    "wearable1": 19416,
+    "wearable2": 6408,
+    "wearable3": 31227,
+    "wearable4": 19417,
+    "wearable5": 23670,
+    "wearable6": 522,
+    "wearable7": 790,
+    "wearable8": 791,
+    "wearable9": 792,
+    "wearable10": 793,
+    "wearable11": 816,
+    "wearable12": 14912,
+    "wearable13": 34482
+   },
+   "player9": {
+    "wearable0": 4483,
+    "wearable1": 33640,
+    "style1": 0,
+    "wearable2": 33644,
+    "wearable3": 33641,
+    "wearable4": 33643,
+    "wearable5": 8632,
+    "wearable6": 790,
+    "wearable7": 791,
+    "wearable8": 792,
+    "wearable9": 828,
+    "wearable10": 816,
+    "wearable11": 13816,
+    "wearable12": 34482
+   }
+  }
+ },
+ "previously": {
+  "map": {
+   "radiant_score": 12
+  },
+  "player": {
+   "team2": {
+    "player0": {
+     "assists": 5,
+     "gold": 29,
+     "gold_reliable": 29,
+     "gold_unreliable": 0,
+     "gold_from_hero_kills": 321,
+     "gold_from_income": 954,
+     "gold_from_shared": 321,
+     "gpm": 190,
+     "xpm": 307,
+     "net_worth": 1584
+    },
+    "player1": {
+     "kills": 3,
+     "kill_streak": 2,
+     "gold": 244,
+     "gold_reliable": 147,
+     "gold_unreliable": 97,
+     "gold_from_hero_kills": 1105,
+     "gold_from_income": 954,
+     "gold_from_shared": 655,
+     "gpm": 223,
+     "xpm": 369,
+     "net_worth": 2294,
+     "hero_damage": 6127,
+     "damage_received_pre_reduction_magical": 2278,
+     "damage_received_post_reduction_magical": 1641,
+     "damage_outgoing_pre_reduction_magical": 5400,
+     "damage_outgoing_post_reduction_magical": 3673
+    },
+    "player2": {
+     "assists": 1,
+     "gold": 179,
+     "gold_reliable": 54,
+     "gold_unreliable": 125,
+     "gold_from_hero_kills": 762,
+     "gold_from_income": 954,
+     "gold_from_shared": 292,
+     "gpm": 362,
+     "xpm": 494,
+     "net_worth": 4174,
+     "damage_received_pre_reduction_magical": 6864,
+     "damage_received_post_reduction_magical": 4908
+    },
+    "player3": {
+     "gold": 1529,
+     "gold_reliable": 325,
+     "gold_from_income": 954,
+     "net_worth": 4559
+    },
+    "player4": {
+     "gold": 107,
+     "gold_reliable": 62,
+     "gold_from_income": 954,
+     "net_worth": 4524
+    }
+   },
+   "team3": {
+    "player5": {
+     "gold": 12,
+     "gold_reliable": 12,
+     "gold_from_income": 954,
+     "net_worth": 4802
+    },
+    "player6": {
+     "gold": 220,
+     "gold_reliable": 123,
+     "gold_from_income": 954,
+     "net_worth": 2085
+    },
+    "player7": {
+     "gold": 123,
+     "gold_reliable": 48,
+     "gold_from_income": 954,
+     "net_worth": 4443
+    },
+    "player8": {
+     "gold": 927,
+     "gold_reliable": 498,
+     "gold_from_income": 954,
+     "net_worth": 3497
+    },
+    "player9": {
+     "deaths": 0,
+     "kill_streak": 4,
+     "gold": 515,
+     "gold_reliable": 333,
+     "gold_unreliable": 182,
+     "gold_from_income": 954,
+     "xpm": 326,
+     "net_worth": 2400,
+     "hero_damage": 7094,
+     "gold_lost_to_death": 0,
+     "damage_received_pre_reduction_magical": 2113,
+     "damage_received_post_reduction_magical": 1502,
+     "damage_outgoing_pre_reduction_magical": 4714,
+     "damage_outgoing_post_reduction_magical": 2932
+    }
+   }
+  },
+  "hero": {
+   "team2": {
+    "player0": {
+     "xpos": -207,
+     "ypos": -1209,
+     "xp": 3344,
+     "buyback_cost": 321,
+     "health": 671,
+     "health_percent": 79,
+     "mana": 190
+    },
+    "player1": {
+     "xpos": 51,
+     "ypos": -195,
+     "xp": 4015,
+     "buyback_cost": 376,
+     "health": 607,
+     "health_percent": 67,
+     "mana": 75,
+     "has_debuff": false
+    },
+    "player2": {
+     "xpos": 85,
+     "ypos": -730,
+     "xp": 5382,
+     "buyback_cost": 521,
+     "health": 209,
+     "health_percent": 12
+    },
+    "player3": {
+     "health": 1094,
+     "mana": 314,
+     "mana_percent": 60
+    },
+    "player4": {
+     "health": 778,
+     "health_percent": 43,
+     "mana": 267,
+     "mana_percent": 49
+    }
+   },
+   "team3": {
+    "player5": {
+     "xpos": 2977,
+     "ypos": 2978,
+     "health": 43,
+     "mana": 101
+    },
+    "player6": {
+     "xpos": -1287,
+     "ypos": 1235,
+     "mana": 473
+    },
+    "player7": {
+     "health": 976
+    },
+    "player8": {
+     "xpos": 5295,
+     "ypos": 5346
+    },
+    "player9": {
+     "alive": true,
+     "respawn_seconds": 0,
+     "buyback_cost": 384,
+     "health": 4,
+     "has_debuff": true
+    }
+   }
+  },
+  "abilities": {
+   "team2": {
+    "player0": {
+     "ability3": {
+      "cooldown": 6
+     }
+    },
+    "player1": {
+     "ability2": {
+      "can_cast": false,
+      "max_cooldown": 0,
+      "charges": 0,
+      "charge_cooldown": 1
+     },
+     "ability3": {
+      "charges": 4
+     },
+     "ability4": {
+      "cooldown": 15
+     }
+    }
+   },
+   "team3": {
+    "player5": {
+     "ability3": {
+      "cooldown": 113
+     }
+    },
+    "player9": {
+     "ability3": {
+      "cooldown": 43
+     }
+    }
+   }
+  },
+  "items": {
+   "team2": {
+    "player1": {
+     "slot0": {
+      "cooldown": 10,
+      "item_charges": 1,
+      "charges": 1
+     }
+    },
+    "player2": {
+     "slot0": {
+      "cooldown": 6
+     }
+    }
+   },
+   "team3": {
+    "player8": {
+     "teleport0": {
+      "cooldown": 36
+     }
+    },
+    "player9": {
+     "slot0": {
+      "cooldown": 14
+     },
+     "slot2": {
+      "cooldown": 4
+     },
+     "teleport0": {
+      "name": "empty"
+     }
+    }
+   }
+  },
+  "events": {
+   "event": {
+    "game_time": 852,
+    "data": "{\"type\":\"CHAT_MESSAGE_ITEM_PURCHASE\",\"value\":188,\"playerid1\":0,\"playerid2\":-1,\"time\":635.300049}"
+   }
+  },
+  "couriers": {
+   "courier0": {
+    "xpos": 4093,
+    "ypos": 3871
+   },
+   "courier1": {
+    "xpos": -1338,
+    "ypos": 2610,
+    "yaw": -90
+   },
+   "courier5": {
+    "xpos": -2474,
+    "ypos": -3831,
+    "yaw": 47
+   },
+   "courier6": {
+    "xpos": -807,
+    "ypos": -1730
+   }
+  }
+ },
+ "added": {
+  "player": {
+   "team2": {
+    "player1": {
+     "kill_list": {
+      "victimid_9": true
+     }
+    }
+   }
+  },
+  "items": {
+   "team3": {
+    "player9": {
+     "teleport0": {
+      "purchaser": true,
+      "item_level": true,
+      "can_cast": true,
+      "cooldown": true,
+      "max_cooldown": true,
+      "passive": true,
+      "item_charges": true,
+      "charges": true
+     }
+    }
+   }
+  }
+ }
+}

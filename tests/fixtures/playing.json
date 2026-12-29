@@ -1,0 +1,494 @@
+{
+ "provider": {
+  "name": "Dota 2",
+  "appid": 570,
+  "version": 48,
+  "timestamp": 1700001730
+ },
+ "map": {
+  "name": "hero_demo_frostivus",
+  "matchid": "1000000000",
+  "game_time": 54,
+  "clock_time": 52,
+  "daytime": true,
+  "nightstalker_night": false,
+  "radiant_score": 0,
+  "dire_score": 0,
+  "game_state": "DOTA_GAMERULES_STATE_GAME_IN_PROGRESS",
+  "paused": false,
+  "win_team": "none",
+  "customgamename": "",
+  "ward_purchase_cooldown": 0
+ },
+ "player": {
+  "steamid": "76561190000000000",
+  "accountid": "1000",
+  "name": "Player 0",
+  "activity": "playing",
+  "kills": 0,
+  "deaths": 0,
+  "assists": 0,
+  "last_hits": 1,
+  "denies": 0,
+  "kill_streak": 0,
+  "commands_issued": 35,
+  "kill_list": {},
+  "team_name": "radiant",
+  "player_slot": 0,
+  "team_slot": 0,
+  "gold": 99999,
+  "gold_reliable": 98399,
+  "gold_unreliable": 1600,
+  "gold_from_hero_kills": 0,
+  "gold_from_creep_kills": 0,
+  "gold_from_summon_kills": 0,
+  "gold_from_income": 76,
+  "gold_from_shared": 0,
+  "gpm": 55630,
+  "xpm": 0
+ },
+ "hero": {
+  "facet": 0,
+  "xpos": -138,
+  "ypos": -1745,
+  "id": 44,
+  "name": "npc_dota_hero_phantom_assassin",
+  "level": 30,
+  "xp": 66600,
+  "alive": true,
+  "respawn_seconds": 0,
+  "buyback_cost": 9451,
+  "buyback_cooldown": 0,
+  "health": 2366,
+  "max_health": 2720,
+  "health_percent": 86,
+  "mana": 1025,
+  "max_mana": 1131,
+  "mana_percent": 90,
+  "silenced": false,
+  "stunned": false,
+  "disarmed": false,
+  "magicimmune": false,
+  "hexed": false,
+  "muted": false,
+  "break": false,
+  "aghanims_scepter": false,
+  "aghanims_shard": false,
+  "smoked": false,
+  "permanent_buffs": {},
+  "has_debuff": true,
+  "talent_1": true,
+  "talent_2": true,
+  "talent_3": true,
+  "talent_4": true,
+  "talent_5": true,
+  "talent_6": true,
+  "talent_7": true,
+  "talent_8": true,
+  "attributes_level": 7
+ },
+ "abilities": {
+  "ability0": {
+   "name": "phantom_assassin_stifling_dagger",
+   "level": 4,
+   "can_cast": false,
+   "passive": false,
+   "ability_active": true,
+   "cooldown": 1,
+   "max_cooldown": 4,
+   "ultimate": false
+  },
+  "ability1": {
+   "name": "phantom_assassin_phantom_strike",
+   "level": 4,
+   "can_cast": false,
+   "passive": false,
+   "ability_active": true,
+   "cooldown": 0,
+   "max_cooldown": 0,
+   "ultimate": false,
+   "charges": 0,
+   "max_charges": 2,
+   "charge_cooldown": 10
+  },
+  "ability2": {
+   "name": "phantom_assassin_blur",
+   "level": 1,
+   "can_cast": true,
+   "passive": false,
+   "ability_active": true,
+   "cooldown": 0,
+   "max_cooldown": 0,
+   "ultimate": false
+  },
+  "ability3": {
+   "name": "phantom_assassin_immaterial",
+   "level": 4,
+   "can_cast": false,
+   "passive": true,
+   "ability_active": true,
+   "cooldown": 0,
+   "max_cooldown": 0,
+   "ultimate": false
+  },
+  "ability4": {
+   "name": "phantom_assassin_coup_de_grace",
+   "level": 3,
+   "can_cast": false,
+   "passive": true,
+   "ability_active": true,
+   "cooldown": 0,
+   "max_cooldown": 0,
+   "ultimate": true
+  },
+  "ability5": {
+   "name": "plus_high_five",
+   "level": 1,
+   "can_cast": true,
+   "passive": false,
+   "ability_active": true,
+   "cooldown": 0,
+   "max_cooldown": 0,
+   "ultimate": false
+  },
+  "ability6": {
+   "name": "plus_guild_banner",
+   "level": 1,
+   "can_cast": true,
+   "passive": false,
+   "ability_active": true,
+   "cooldown": 0,
+   "max_cooldown": 0,
+   "ultimate": false
+  },
+  "ability7": {
+   "name": "seasonal_dark_carnival_balloon",
+   "level": 1,
+   "can_cast": true,
+   "passive": false,
+   "ability_active": true,
+   "cooldown": 0,
+   "max_cooldown": 0,
+   "ultimate": false,
+   "charges": 10,
+   "max_charges": 10,
+   "charge_cooldown": 0
+  },
+  "ability8": {
+   "name": "seasonal_dark_carnival_firework",
+   "level": 1,
+   "can_cast": true,
+   "passive": false,
+   "ability_active": true,
+   "cooldown": 0,
+   "max_cooldown": 0,
+   "ultimate": false,
+   "charges": 10,
+   "max_charges": 10,
+   "charge_cooldown": 0
+  },
+  "ability9": {
+   "name": "seasonal_dark_carnival_pie",
+   "level": 1,
+   "can_cast": true,
+   "passive": false,
+   "ability_active": true,
+   "cooldown": 0,
+   "max_cooldown": 0,
+   "ultimate": false,
+   "charges": 10,
+   "max_charges": 10,
+   "charge_cooldown": 0
+  }
+ },
+ "items": {
+  "slot0": {
+   "name": "item_bfury",
+   "purchaser": 0,
+   "item_level": 1,
+   "can_cast": true,
+   "cooldown": 0,
+   "max_cooldown": 0,
+   "passive": false
+  },
+  "slot1": {
+   "name": "item_desolator",
+   "purchaser": 0,
+   "item_level": 1,
+   "passive": true
+  },
+  "slot2": {
+   "name": "item_black_king_bar",
+   "purchaser": 0,
+   "item_level": 1,
+   "can_cast": true,
+   "cooldown": 0,
+   "max_cooldown": 0,
+   "passive": false
+  },
+  "slot3": {
+   "name": "item_basher",
+   "purchaser": 0,
+   "item_level": 1,
+   "passive": true
+  },
+  "slot4": {
+   "name": "item_power_treads",
+   "purchaser": 0,
+   "item_level": 1,
+   "can_cast": true,
+   "cooldown": 0,
+   "max_cooldown": 0,
+   "passive": false
+  },
+  "slot5": {
+   "name": "item_manta",
+   "purchaser": 0,
+   "item_level": 1,
+   "can_cast": true,
+   "cooldown": 0,
+   "max_cooldown": 0,
+   "passive": false
+  },
+  "slot6": {
+   "name": "empty"
+  },
+  "slot7": {
+   "name": "empty"
+  },
+  "slot8": {
+   "name": "empty"
+  },
+  "stash0": {
+   "name": "empty"
+  },
+  "stash1": {
+   "name": "empty"
+  },
+  "stash2": {
+   "name": "empty"
+  },
+  "stash3": {
+   "name": "empty"
+  },
+  "stash4": {
+   "name": "empty"
+  },
+  "stash5": {
+   "name": "empty"
+  },
+  "teleport0": {
+   "name": "item_tpscroll",
+   "purchaser": 0,
+   "item_level": 1,
+   "can_cast": false,
+   "cooldown": 58,
+   "max_cooldown": 101,
+   "passive": false,
+   "item_charges": 1,
+   "charges": 1
+  },
+  "neutral0": {
+   "name": "empty"
+  },
+  "neutral1": {
+   "name": "empty"
+  },
+  "preserved_neutral6": {
+   "name": "empty"
+  },
+  "preserved_neutral7": {
+   "name": "empty"
+  },
+  "preserved_neutral8": {
+   "name": "empty"
+  },
+  "preserved_neutral9": {
+   "name": "empty"
+  },
+  "preserved_neutral10": {
+   "name": "empty"
+  }
+ },
+ "buildings": {
+  "radiant": {
+   "dota_goodguys_tower1_mid": {
+    "health": 1800,
+    "max_health": 1800
+   }
+  }
+ },
+ "draft": {},
+ "events": [
+  {
+   "game_time": 54,
+   "event_type": "generic_event",
+   "data": "{\"type\":\"CHAT_MESSAGE_MINIBOSS_KILL\",\"value\":2,\"playerid1\":-1,\"playerid2\":-1,\"playerid3\":-1,\"playerid4\":-1,\"playerid5\":-1,\"playerid6\":-1,\"value2\":0,\"value3\":2,\"time\":52.2000046}"
+  },
+  {
+   "game_time": 33,
+   "event_type": "generic_event",
+   "data": "{\"type\":\"CHAT_MESSAGE_ITEM_PURCHASE\",\"value\":147,\"playerid1\":0,\"playerid2\":-1,\"time\":31.4000015}"
+  },
+  {
+   "game_time": 31,
+   "event_type": "generic_event",
+   "data": "{\"type\":\"CHAT_MESSAGE_ITEM_PURCHASE\",\"value\":143,\"playerid1\":0,\"playerid2\":-1,\"time\":28.5666695}"
+  },
+  {
+   "game_time": 30,
+   "event_type": "generic_event",
+   "data": "{\"type\":\"CHAT_MESSAGE_ITEM_PURCHASE\",\"value\":116,\"playerid1\":0,\"playerid2\":-1,\"time\":27.7000027}"
+  },
+  {
+   "game_time": 29,
+   "event_type": "generic_event",
+   "data": "{\"type\":\"CHAT_MESSAGE_ITEM_PURCHASE\",\"value\":168,\"playerid1\":0,\"playerid2\":-1,\"time\":26.6333351}"
+  },
+  {
+   "game_time": 25,
+   "event_type": "generic_event",
+   "data": "{\"type\":\"CHAT_MESSAGE_ITEM_PURCHASE\",\"value\":145,\"playerid1\":0,\"playerid2\":-1,\"time\":22.6333351}"
+  },
+  {
+   "game_time": 24,
+   "event_type": "generic_event",
+   "data": "{\"type\":\"CHAT_MESSAGE_ITEM_PURCHASE\",\"value\":145,\"playerid1\":0,\"playerid2\":-1,\"time\":21.9000015}"
+  }
+ ],
+ "roshan": {},
+ "couriers": {},
+ "neutralitems": {},
+ "minimap": {
+  "o0": {
+   "xpos": -2688,
+   "ypos": -2176,
+   "image": "minimap_ward_obs",
+   "team": 2,
+   "yaw": 130,
+   "unitname": "dota_fountain",
+   "visionrange": 1800
+  },
+  "o1": {
+   "xpos": -2780,
+   "ypos": 1860,
+   "image": "minimap_miscbuilding",
+   "team": 2,
+   "yaw": 270,
+   "unitname": "npc_dota_goodguys_fillers",
+   "visionrange": 0
+  },
+  "o3": {
+   "xpos": -2780,
+   "ypos": 1860,
+   "image": "minimap_plaincircle",
+   "team": 2,
+   "yaw": 302,
+   "unitname": "",
+   "visionrange": 0
+  },
+  "o4": {
+   "xpos": -1472,
+   "ypos": -1344,
+   "image": "minimap_tower45",
+   "team": 2,
+   "yaw": 45,
+   "unitname": "npc_dota_goodguys_tower1_mid",
+   "visionrange": 1900
+  },
+  "o5": {
+   "xpos": 1023,
+   "ypos": 320,
+   "image": "minimap_tower45",
+   "team": 3,
+   "yaw": 45,
+   "unitname": "npc_dota_badguys_tower1_mid",
+   "visionrange": 1900
+  },
+  "o6": {
+   "xpos": -737,
+   "ypos": -488,
+   "image": "minimap_creep",
+   "team": 2,
+   "yaw": 53,
+   "unitname": "npc_dota_creep_goodguys_ranged",
+   "visionrange": 750
+  },
+  "o7": {
+   "xpos": -536,
+   "ypos": -103,
+   "image": "minimap_creep",
+   "team": 2,
+   "yaw": -35,
+   "unitname": "npc_dota_creep_goodguys_melee",
+   "visionrange": 750
+  },
+  "o8": {
+   "xpos": -100,
+   "ypos": 39,
+   "image": "minimap_creep",
+   "team": 3,
+   "yaw": -163,
+   "unitname": "npc_dota_creep_badguys_ranged",
+   "visionrange": 750
+  },
+  "o9": {
+   "xpos": -455,
+   "ypos": -79,
+   "image": "minimap_creep",
+   "team": 3,
+   "yaw": -164,
+   "unitname": "npc_dota_creep_badguys_melee",
+   "visionrange": 750
+  },
+  "o12": {
+   "xpos": -2720,
+   "ypos": 1744,
+   "image": "minimap_plaincircle",
+   "team": 2,
+   "yaw": -167,
+   "unitname": "npc_dota_poogie",
+   "visionrange": 0
+  },
+  "o22": {
+   "xpos": -192,
+   "ypos": -1728,
+   "image": "minimap_plaincircle",
+   "team": 4,
+   "yaw": -19,
+   "unitname": "npc_dota_miniboss",
+   "visionrange": 0
+  }
+ },
+ "league": {
+  "league_id": 0,
+  "match_id": "1000000000"
+ },
+ "wearables": {
+  "wearable0": 31005,
+  "wearable1": 31004,
+  "wearable2": 31006,
+  "wearable3": 31007,
+  "wearable4": 13078,
+  "wearable5": 22723,
+  "wearable6": 817,
+  "wearable7": 14912,
+  "wearable8": 34482
+ },
+ "previously": {
+  "player": {
+   "last_hits": 0,
+   "gpm": 55759
+  },
+  "hero": {
+   "mana": 1023
+  },
+  "events": {
+   "event": {
+    "game_time": 24,
+    "data": "{\"type\":\"CHAT_MESSAGE_ITEM_PURCHASE\",\"value\":145,\"playerid1\":0,\"playerid2\":-1,\"time\":21.9000015}"
+   }
+  }
+ },
+ "added": {}
+}

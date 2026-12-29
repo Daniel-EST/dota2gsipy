@@ -1,27 +1,24 @@
-from typing import DefaultDict, Union
-from collections import defaultdict
+from dataclasses import dataclass
+from typing import Self
+
+from ._parsing import Payload, get_int, get_section, get_str
 
 
-class Provider: 
-    def __init__(self, payload: DefaultDict[str, Union[str, int]]):
-        provider = defaultdict(lambda: None, payload['provider'])
-        self.__name = provider['name']
-        self.__appid = provider['appid']
-        self.__version = provider['version']
-        self.__timestamp = provider['timestamp']
+@dataclass(frozen=True, slots=True, kw_only=True)
+class Provider:
+    """The game client that sent the update."""
 
-    @property
-    def name(self) -> str:
-        return self.__name
+    name: str | None = None
+    appid: int | None = None
+    version: int | None = None
+    timestamp: int | None = None
 
-    @property
-    def appid(self) -> int:
-        return self.__appid
-
-    @property
-    def version(self) -> int:
-        return self.__version
-    
-    @property
-    def timestamp(self) -> int:
-        return self.__timestamp
+    @classmethod
+    def from_payload(cls, payload: Payload) -> Self:
+        provider = get_section(payload, "provider")
+        return cls(
+            name=get_str(provider, "name"),
+            appid=get_int(provider, "appid"),
+            version=get_int(provider, "version"),
+            timestamp=get_int(provider, "timestamp"),
+        )

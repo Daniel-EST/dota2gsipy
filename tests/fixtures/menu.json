@@ -1,0 +1,18 @@
+{
+ "provider": {
+  "name": "Dota 2",
+  "appid": 570,
+  "version": 48,
+  "timestamp": 1700000000
+ },
+ "player": {},
+ "draft": {},
+ "events": [],
+ "roshan": {},
+ "couriers": {},
+ "neutralitems": {},
+ "league": {
+  "league_id": 0,
+  "match_id": "1000000000"
+ }
+}

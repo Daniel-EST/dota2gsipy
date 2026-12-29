@@ -1,7 +1,17 @@
-from typing import DefaultDict, Union
+from dataclasses import dataclass
 from enum import Enum
+from typing import Self
 
-from collections import defaultdict
+from ._parsing import (
+    Payload,
+    get_bool,
+    get_float,
+    get_int,
+    get_numbered_sections,
+    get_section,
+    get_str,
+)
+from .position import Position
 
 
 class DOTA2GameState(Enum):
@@ -16,76 +26,117 @@ class DOTA2GameState(Enum):
     DOTA_GAMERULES_STATE_STRATEGY_TIME = 8
     DOTA_GAMERULES_STATE_WAIT_FOR_PLAYERS_TO_LOAD = 9
     DOTA_GAMERULES_STATE_CUSTOM_GAME_SETUP = 10
+    DOTA_GAMERULES_STATE_TEAM_SHOWCASE = 11
+    DOTA_GAMERULES_STATE_WAIT_FOR_MAP_TO_LOAD = 12
 
-class Map: 
-    def __init__(self, payload: DefaultDict[str, Union[str, int]]):
-        map = defaultdict(lambda: None, payload['map'])
-        self.__name = map['name']
-        self.__match_id = map['matchid']
-        self.__game_time = map['game_time']
-        self.__clock_time = map['clock_time']
-        self.__daytime = map['daytime']
-        self.__nightstalker_night = map['nightstalker_night']
-        self.__radiant_score = map['radiant_score']
-        self.__dire_score = map['dire_score']
-        self.__state = DOTA2GameState[map['game_state']] if map['game_state'] in DOTA2GameState.__members__ else DOTA2GameState.Undefined 
-        self.__paused = map['paused']
-        self.__custom_game_name = map['customgamename']
-        self.__win_team = map['win_team']
-        self.__ward_purchase_cooldown = map['ward_purchase_cooldown']
 
-    @property
-    def name(self) -> str:
-        return self.__name
-    
-    @property
-    def match_id(self) -> str:
-        return self.__match_id
+@dataclass(frozen=True, slots=True, kw_only=True)
+class Watcher:
+    """One of the Watchers on the map, which teams can capture for vision."""
 
-    @property
-    def game_time(self) -> int:
-        return self.__game_time
+    position: Position = Position()
+    capture_state: str | None = None
+    """``not_captured``, or the team that holds it."""
 
-    @property
-    def clock_time(self) -> int:
-        return self.__clock_time
+    @classmethod
+    def from_payload(cls, watcher: Payload) -> Self:
+        return cls(
+            position=Position(get_int(watcher, "location_x"), get_int(watcher, "location_y")),
+            capture_state=get_str(watcher, "capture_state"),
+        )
 
-    @property
-    def daytime(self) -> bool:
-        return self.__daytime
 
-    @property
-    def nightstalker_night(self) -> bool:
-        return self.__nightstalker_night
+@dataclass(frozen=True, slots=True, kw_only=True)
+class Map:
+    """The current match.
 
-    @property
-    def radiant_score(self) -> int:
-        return self.__radiant_score
+    The game sends the Roshan, Tormentor and per-team fields only while spectating.
+    """
 
-    @property
-    def dire_score(self) -> int:
-        return self.__dire_score
+    name: str | None = None
+    match_id: str | None = None
+    """``0`` outside of real matches, such as in hero demo."""
+    game_time: int | None = None
+    """Seconds on a timer that starts before the in-game clock. Events use this one."""
+    clock_time: int | None = None
+    """Seconds on the in-game clock, negative before the game starts."""
+    daytime: bool | None = None
+    nightstalker_night: bool | None = None
+    radiant_score: int | None = None
+    dire_score: int | None = None
+    state: DOTA2GameState = DOTA2GameState.Undefined
+    paused: bool | None = None
+    custom_game_name: str | None = None
+    win_team: str | None = None
+    """``none`` until the match ends."""
+    ward_purchase_cooldown: int | None = None
+    radiant_ward_purchase_cooldown: int | None = None
+    dire_ward_purchase_cooldown: int | None = None
+    roshan_state: str | None = None
+    """Such as ``alive``."""
+    roshan_state_end_seconds: int | None = None
+    radiant_glyph_cooldown: float | None = None
+    """Seconds left."""
+    dire_glyph_cooldown: float | None = None
+    """Seconds left."""
+    radiant_scan_cooldown: float | None = None
+    """Seconds left."""
+    dire_scan_cooldown: float | None = None
+    """Seconds left."""
+    radiant_scan_charges: int | None = None
+    dire_scan_charges: int | None = None
+    radiant_lotus_pool_count: int | None = None
+    dire_lotus_pool_count: int | None = None
+    radiant_wisdom_shrine: bool | None = None
+    dire_wisdom_shrine: bool | None = None
+    radiant_win_chance: int | None = None
+    """0 to 100."""
+    tormentor_state: str | None = None
+    """Such as ``has_not_spawned``."""
+    tormentor_state_end_seconds: int | None = None
+    """Seconds until the state changes."""
+    tormentor_state_location: str | None = None
+    """Such as ``bottom``."""
+    watchers: tuple[Watcher, ...] = ()
 
-    @property
-    def state(self) -> DOTA2GameState:
-        return self.__state
-
-    @property
-    def paused(self) -> bool:
-        return self.__paused
-
-    @property
-    def matchid(self) -> int:
-        return self.__matchid
-
-    @property
-    def custom_game_name(self) -> int:
-        return self.__custom_game_name
-
-    @property
-    def win_team(self) -> str:
-        return self.__win_team
-
-    @property
-    def ward_purchase_cooldown(self) -> int:
-        return self.__ward_purchase_cooldown
+    @classmethod
+    def from_payload(cls, payload: Payload) -> Self:
+        section = get_section(payload, "map")
+        state = get_str(section, "game_state") or ""
+        return cls(
+            name=get_str(section, "name"),
+            match_id=get_str(section, "matchid"),
+            game_time=get_int(section, "game_time"),
+            clock_time=get_int(section, "clock_time"),
+            daytime=get_bool(section, "daytime"),
+            nightstalker_night=get_bool(section, "nightstalker_night"),
+            radiant_score=get_int(section, "radiant_score"),
+            dire_score=get_int(section, "dire_score"),
+            state=DOTA2GameState.__members__.get(state, DOTA2GameState.Undefined),
+            paused=get_bool(section, "paused"),
+            custom_game_name=get_str(section, "customgamename"),
+            win_team=get_str(section, "win_team"),
+            ward_purchase_cooldown=get_int(section, "ward_purchase_cooldown"),
+            radiant_ward_purchase_cooldown=get_int(section, "radiant_ward_purchase_cooldown"),
+            dire_ward_purchase_cooldown=get_int(section, "dire_ward_purchase_cooldown"),
+            roshan_state=get_str(section, "roshan_state"),
+            roshan_state_end_seconds=get_int(section, "roshan_state_end_seconds"),
+            radiant_glyph_cooldown=get_float(section, "radiant_glyph_cooldown"),
+            dire_glyph_cooldown=get_float(section, "dire_glyph_cooldown"),
+            radiant_scan_cooldown=get_float(section, "radiant_scan_cooldown"),
+            dire_scan_cooldown=get_float(section, "dire_scan_cooldown"),
+            radiant_scan_charges=get_int(section, "radiant_scan_charges"),
+            dire_scan_charges=get_int(section, "dire_scan_charges"),
+            radiant_lotus_pool_count=get_int(section, "radiant_lotus_pool_count"),
+            dire_lotus_pool_count=get_int(section, "dire_lotus_pool_count"),
+            radiant_wisdom_shrine=get_bool(section, "radiant_wisdom_shrine"),
+            dire_wisdom_shrine=get_bool(section, "dire_wisdom_shrine"),
+            radiant_win_chance=get_int(section, "radiant_win_chance"),
+            tormentor_state=get_str(section, "tormentor_state"),
+            tormentor_state_end_seconds=get_int(section, "tormentor_state_end_seconds"),
+            tormentor_state_location=get_str(section, "tormentor_state_location"),
+            watchers=tuple(
+                Watcher.from_payload(watcher)
+                for watcher in get_numbered_sections(get_section(section, "watchers"), "watcher")
+            ),
+        )
